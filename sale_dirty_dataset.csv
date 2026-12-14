@@ -1,0 +1,1301 @@
+Date,Product,Category,Quantity,Price,Discount_%,Total_Sales,Region,Sales_Channel,Payment_Method,Customer_Type,Customer_Rating,Delivery_Days
+"Wednesday, January 1, 2020",Office Chair,Furniture,2,375000,5.0,300.0,Bago,Agent,Mobile Pay,Retail,5.0,2.0
+1/2/2020,Desk,Furniture,21,750000 MMK,0.0,6300.0,Mandalay,Agent,Mobile Pay,VIP,1.0,
+1/3/2020,Mouse,Accessories,14,62500 MMK,,350.0,Yangon,Agent,Mobile Pay,VIP,4.0,7.0
+1/4/2020,Mouse,Accessories,3,62500 MMK,0.0,75.0,Yangon,Agent,Credit Card,Retail,4.0,-1.0
+1/5/2020,Laptop,Electronics,0,2000000.0 MMK,0.0,,Mandalay,Agent,Mobile Pay,Retail,2.0,5.0
+1/6/2020,Keyboard,Accessories,6,100000 MMK,15.0,240.0,Yangon,In-Store,Cash,Retail,,7.0
+1/7/2020,Mouse,Accessories,5,62500 MMK,10.0,125.0,Mandalay,Agent,Cash,Wholesale,5.0,1.0
+"Wednesday, January 8, 2020",Headphones,Accessories,2,125000 MMK,15.0,100.0,Mandalay,Agent,Mobile Pay,Retail,2.0,5.0
+"Thursday, January 9, 2020",Keyboard,Accessories,2,100000 MMK,15.0,80.0,Mandalay,Agent,Mobile Pay,Wholesale,,2.0
+1/10/2020,Headphones,Accessories,15,125000 MMK,10.0,750.0,bago,Agent,Mobile Pay,Wholesale,4.0,5.0
+1/11/2020,Monitor,Electronics,13,625000 MMK,0.0,3250.0,Magway,In-Store,Mobile Pay,Wholesale,2.0,7.0
+1/12/2020,Keyboard,Accessories,12,100000,,480.0,Magway,In-Store,Cash,Retail,4.0,5.0
+1/13/2020,Laptop,Electronics,2,2000000 MMK,15.0,1600.0,Yangon,Agent,Mobile Pay,VIP,4.0,-1.0
+1/14/2020,Monitor,Electronics,5,625000 MMK,15.0,1250.0,Magway,Online,Mobile Pay,Wholesale,1.0,
+1/15/2020,Desk,Furniture,19,750000 MMK,,5700.0,Bago,Agent,Credit Card,VIP,,7.0
+1/16/2020,Mouse,Accessories,7,62500 MMK,5.0,175.0,Naypyidaw,Online,Cash,VIP,3.0,7.0
+1/17/2020,Desk,Furniture,6,750000 MMK,10.0,1800.0,Bago,Agent,Mobile Pay,Retail,2.0,-1.0
+1/18/2020,Desk,Furniture,8,750000 MMK,5.0,2400.0,Mandalay,Agent,Cash,Wholesale,1.0,7.0
+1/19/2020,Desk,Furniture,13,750000 MMK,5.0,3900.0,Magway,Agent,Cash,Wholesale,4.0,
+1/20/2020,Laptop,Electronics,-1,2000000 MMK,15.0,,Magway,Online,Mobile Pay,Retail,2.0,7.0
+1/21/2020,Mouse,Accessories,11,62500 MMK,,275.0,Naypyidaw,In-Store,Mobile Pay,Retail,4.0,5.0
+1/22/2020,Monitor,Electronics,14,625000 MMK,15.0,3500.0,Yangon,In-Store,Mobile Pay,Retail,2.0,-1.0
+1/23/2020,Laptop,Electronics,18,2000000 MMK,15.0,14400.0,Mandalay,Agent,Cash,VIP,1.0,
+1/24/2020,Monitor,Electronics,7,625000 MMK,5.0,1750.0,Bago,In-Store,Mobile Pay,VIP,1.0,1.0
+1/25/2020,Mobile Phone,Electronics,15,1250000 MMK,5.0,7500.0,Bago,Agent,Mobile Pay,Retail,,3.0
+1/26/2020,Monitor,Electronics,18,625000 MMK,10.0,4500.0,Bago,Online,Cash,Retail,2.0,7.0
+1/27/2020,Mobile Phone,Electronics,10,1250000 MMK,15.0,5000.0,Naypyidaw,Online,Mobile Pay,Wholesale,1.0,3.0
+1/28/2020,Office Chair,Furniture,10,375000 MMK,0.0,1500.0,Yangon,Online,Credit Card,VIP,1.0,3.0
+1/29/2020,Laptop,Electronics,9,2000000 MMK,0.0,7200.0,mandalay,Agent,Mobile Pay,Retail,1.0,7.0
+1/30/2020,Headphones,Accessories,9,125000 MMK,5.0,450.0,Naypyidaw,Online,Cash,Retail,5.0,3.0
+1/31/2020,Monitor,Electronics,14,625000 MMK,15.0,3500.0,Mandalay,In-Store,Cash,Retail,2.0,3.0
+2/1/2020,Laptop,Electronics,-1,2000000 MMK,15.0,,Bago,Online,Mobile Pay,Retail,,5.0
+2/2/2020,Mobile Phone,Electronics,12,1250000 MMK,,6000.0,Bago,Online,Cash,Wholesale,3.0,3.0
+2/3/2020,Laptop,Electronics,9,2000000 MMK,5.0,7200.0,Yangon,Online,Mobile Pay,Wholesale,1.0,-1.0
+2/4/2020,Monitor,Electronics,10,625000 MMK,,2500.0,Magway,Agent,Cash,Retail,2.0,3.0
+2/5/2020,Laptop,Electronics,19,2000000 MMK,10.0,15200.0,Mandalay,Agent,Mobile Pay,Wholesale,,-1.0
+2/6/2020,Desk,Furniture,14,750000 MMK,10.0,4200.0,Magway,Agent,Mobile Pay,Wholesale,3.0,7.0
+2/7/2020,Desk,Furniture,22,750000 MMK,15.0,6600.0,Bago,Agent,Cash,VIP,5.0,-1.0
+2/8/2020,Laptop,Electronics,7,2000000 MMK,,5600.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,2.0,5.0
+2/9/2020,Office Chair,Furniture,18,375000 MMK,0.0,2700.0,Bago,In-Store,Mobile Pay,Retail,1.0,7.0
+2/10/2020,Mobile Phone,Electronics,19,1250000 MMK,10.0,9500.0,Bago,Agent,Mobile Pay,Retail,1.0,-1.0
+2/11/2020,Keyboard,Accessories,5,100000 MMK,15.0,200.0,Naypyidaw,Agent,Mobile Pay,Wholesale,2.0,1.0
+2/12/2020,Mouse,Accessories,13,62500 MMK,10.0,325.0,Naypyidaw,Agent,Mobile Pay,Wholesale,3.0,1.0
+2/13/2020,Laptop,Electronics,11,2000000 MMK,0.0,8800.0,Magway,In-Store,Mobile Pay,Retail,5.0,1.0
+2/14/2020,Monitor,Electronics,15,625000 MMK,15.0,3750.0,Mandalay,In-Store,Credit Card,VIP,1.0,2.0
+2/15/2020,Keyboard,Accessories,17,100000 MMK,15.0,680.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,3.0
+2/16/2020,Desk,Furniture,18,750000 MMK,5.0,5400.0,Yangon,Agent,Cash,VIP,3.0,-1.0
+2/17/2020,Monitor,Electronics,20,625000 MMK,,5000.0,Bago,In-Store,Cash,Wholesale,5.0,-1.0
+2/18/2020,Desk,Furniture,7,750000 MMK,5.0,2100.0,Mandalay,Online,Cash,Retail,3.0,7.0
+2/19/2020,Desk,Furniture,3,750000 MMK,15.0,900.0,Bago,In-Store,Mobile Pay,VIP,5.0,5.0
+2/20/2020,Monitor,Electronics,10,625000 MMK,5.0,2500.0,Yangon,Agent,Mobile Pay,Wholesale,3.0,1.0
+2/21/2020,Mobile Phone,Electronics,17,1250000 MMK,10.0,8500.0,Naypyidaw,Agent,Cash,Retail,5.0,1.0
+2/22/2020,Office Chair,Furniture,8,375000 MMK,10.0,1200.0,Yangon,Agent,Mobile Pay,Retail,3.0,1.0
+2/23/2020,Headphones,Accessories,2,125000 MMK,0.0,100.0,Magway,In-Store,Mobile Pay,Retail,5.0,-1.0
+2/24/2020,Mobile Phone,Electronics,14,1250000 MMK,5.0,7000.0,Yangon,Agent,Mobile Pay,VIP,3.0,1.0
+2/25/2020,Monitor,Electronics,18,625000 MMK,,4500.0,Mandalay,Agent,Cash,Retail,3.0,5.0
+2/26/2020,Office Chair,Furniture,20,375000 MMK,,3000.0,Mandalay,Agent,Credit Card,VIP,,1.0
+2/27/2020,Mouse,Accessories,20,62500 MMK,,500.0,Bago,Agent,Cash,Retail,,
+2/28/2020,Mouse,Accessories,2,62500 MMK,10.0,50.0,Mandalay,Agent,Mobile Pay,VIP,1.0,
+2/29/2020,Monitor,Electronics,15,625000 MMK,0.0,3750.0,Yangon,In-Store,Cash,VIP,4.0,1.0
+3/1/2020,Office Chair,Furniture,12,375000 MMK,,1800.0,Magway,Online,Mobile Pay,Retail,1.0,3.0
+3/2/2020,Headphones,Accessories,-2,125000 MMK,,,Bago,Agent,Credit Card,Retail,2.0,-1.0
+3/3/2020,Mobile Phone,Electronics,18,1250000 MMK,5.0,9000.0,Mandalay,Agent,Mobile Pay,Wholesale,4.0,1.0
+3/4/2020,Headphones,Accessories,23,125000 MMK,,1150.0,Yangon,Agent,Mobile Pay,VIP,3.0,-1.0
+3/5/2020,Keyboard,Accessories,-1,100000 MMK,0.0,,Yangon,Online,Mobile Pay,Retail,3.0,2.0
+3/6/2020,Desk,Furniture,15,750000 MMK,10.0,4500.0,Naypyidaw,Agent,Cash,Wholesale,5.0,2.0
+3/7/2020,Monitor,Electronics,5,625000 MMK,10.0,1250.0,Magway,Agent,Mobile Pay,Retail,5.0,5.0
+3/8/2020,Mobile Phone,Electronics,13,1250000 MMK,5.0,6500.0,Yangon,In-Store,Cash,Retail,3.0,7.0
+3/9/2020,Monitor,Electronics,13,625000 MMK,15.0,3250.0,Mandalay,Online,Cash,Retail,4.0,-1.0
+3/10/2020,Keyboard,Accessories,1,100000 MMK,,40.0,Mandalay,In-Store,Credit Card,Retail,2.0,
+3/11/2020,Desk,Furniture,8,750000 MMK,,2400.0,Mandalay,Agent,Credit Card,Retail,2.0,1.0
+3/12/2020,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Naypyidaw,Agent,Mobile Pay,Retail,,2.0
+3/13/2020,Mouse,Accessories,15,62500 MMK,,375.0,Mandalay,In-Store,Mobile Pay,Wholesale,3.0,5.0
+3/14/2020,Desk,Furniture,11,750000 MMK,0.0,3300.0,Yangon,Agent,Cash,Retail,5.0,-1.0
+3/15/2020,Mouse,Accessories,10,62500 MMK,0.0,250.0,Magway,Agent,Mobile Pay,Retail,4.0,5.0
+3/16/2020,Mobile Phone,Electronics,-2,1250000 MMK,0.0,,Bago,Agent,Mobile Pay,VIP,5.0,5.0
+3/17/2020,Laptop,Electronics,24,2000000 MMK,5.0,19200.0,Bago,Agent,Mobile Pay,Wholesale,3.0,-1.0
+3/18/2020,Mouse,Accessories,18,62500 MMK,10.0,450.0,Mandalay,In-Store,Credit Card,Retail,2.0,3.0
+3/19/2020,Headphones,Accessories,15,125000 MMK,5.0,750.0,Naypyidaw,Online,Mobile Pay,Wholesale,,
+3/20/2020,Laptop,Electronics,17,2000000 MMK,10.0,13600.0,Mandalay,In-Store,Credit Card,Retail,5.0,5.0
+3/21/2020,Office Chair,Furniture,2,375000 MMK,,300.0,Magway,Online,Credit Card,VIP,,
+3/22/2020,Mobile Phone,Electronics,20,1250000 MMK,15.0,10000.0,Magway,Agent,Cash,Retail,1.0,5.0
+3/23/2020,Office Chair,Furniture,17,375000 MMK,0.0,2550.0,yangon,Agent,Mobile Pay,Wholesale,1.0,7.0
+3/24/2020,Monitor,Electronics,5,625000 MMK,,1250.0,Naypyidaw,In-Store,Credit Card,Wholesale,1.0,1.0
+3/25/2020,Headphones,Accessories,1,125000 MMK,15.0,50.0,Naypyidaw,In-Store,Mobile Pay,Retail,,
+3/26/2020,Keyboard,Accessories,10,100000 MMK,0.0,400.0,Naypyidaw,Agent,Cash,Wholesale,2.0,-1.0
+3/27/2020,Keyboard,Accessories,3,100000 MMK,0.0,120.0,Mandalay,Agent,Mobile Pay,Retail,3.0,5.0
+3/28/2020,Desk,Furniture,10,750000 MMK,,3000.0,Yangon,Agent,Mobile Pay,Retail,,5.0
+3/29/2020,Monitor,Electronics,7,625000 MMK,15.0,1750.0,Yangon,Agent,Credit Card,Wholesale,5.0,3.0
+3/30/2020,Keyboard,Accessories,3,100000 MMK,,120.0,Bago,Agent,Cash,Retail,4.0,1.0
+3/31/2020,Mobile Phone,Electronics,18,1250000 MMK,10.0,9000.0,Bago,In-Store,Cash,Wholesale,4.0,1.0
+4/1/2020,Monitor,Electronics,7,625000 MMK,0.0,1750.0,mdy,In-Store,Mobile Pay,Retail,4.0,7.0
+4/2/2020,Mobile Phone,Electronics,7,1250000 MMK,10.0,3500.0,Mandalay,Agent,Mobile Pay,Wholesale,2.0,2.0
+4/3/2020,Monitor,Electronics,15,625000 MMK,15.0,3750.0,Naypyidaw,Agent,Mobile Pay,Retail,2.0,
+4/4/2020,Laptop,Electronics,14,2000000 MMK,5.0,11200.0,Magway,Online,Cash,VIP,5.0,
+4/5/2020,Mobile Phone,Electronics,5,1250000 MMK,15.0,2500.0,Yangon,Online,Credit Card,VIP,3.0,1.0
+4/6/2020,Mobile Phone,Electronics,-2,1250000 MMK,15.0,,Bago,Agent,Mobile Pay,VIP,5.0,3.0
+4/7/2020,Mobile Phone,Electronics,-2,1250000 MMK,5.0,,Magway,In-Store,Credit Card,Retail,4.0,7.0
+4/8/2020,Monitor,Electronics,13,625000 MMK,10.0,3250.0,Naypyidaw,Online,Mobile Pay,VIP,,7.0
+4/9/2020,Keyboard,Accessories,23,100000 MMK,0.0,920.0,Yangon,Online,Mobile Pay,Retail,,3.0
+4/10/2020,Office Chair,Furniture,12,375000 MMK,15.0,1800.0,Bago,In-Store,Cash,VIP,2.0,1.0
+4/11/2020,Mobile Phone,Electronics,12,1250000 MMK,10.0,6000.0,Naypyidaw,Agent,Mobile Pay,Wholesale,1.0,7.0
+4/12/2020,Headphones,Accessories,10,125000 MMK,,500.0,Yangon,In-Store,Cash,Retail,,2.0
+4/13/2020,Monitor,Electronics,-2,625000 MMK,10.0,,Bago,Agent,Mobile Pay,Wholesale,,
+4/14/2020,Laptop,Electronics,24,2000000 MMK,,19200.0,Yangon,Agent,Credit Card,Retail,5.0,3.0
+4/15/2020,Laptop,Electronics,-1,2000000 MMK,,,Naypyidaw,Agent,Mobile Pay,Retail,1.0,3.0
+4/16/2020,Office Chair,Furniture,5,375000 MMK,5.0,750.0,Mandalay,Agent,Credit Card,Retail,1.0,2.0
+4/17/2020,Office Chair,Furniture,5,375000 MMK,10.0,750.0,Mandalay,Agent,Credit Card,Wholesale,3.0,1.0
+4/18/2020,Desk,Furniture,15,750000 MMK,0.0,4500.0,Yangon,Agent,Cash,Retail,4.0,5.0
+4/19/2020,Monitor,Electronics,14,625000 MMK,,3500.0,Yangon,Agent,Cash,VIP,3.0,
+4/20/2020,Monitor,Electronics,14,625000 MMK,5.0,3500.0,Magway,Online,Credit Card,VIP,5.0,2.0
+4/21/2020,Office Chair,Furniture,20,375000 MMK,10.0,3000.0,Yangon,In-Store,Mobile Pay,Wholesale,3.0,5.0
+4/22/2020,Laptop,Electronics,-2,2000000 MMK,5.0,,Mandalay,In-Store,Cash,Retail,2.0,2.0
+4/23/2020,Mouse,Accessories,14,62500 MMK,10.0,350.0,Naypyidaw,In-Store,Mobile Pay,VIP,4.0,-1.0
+4/24/2020,Headphones,Accessories,0,125000 MMK,0.0,,Yangon,Agent,Mobile Pay,Retail,1.0,-1.0
+4/25/2020,Office Chair,Furniture,9,375000 MMK,5.0,1350.0,Naypyidaw,Agent,Mobile Pay,VIP,3.0,3.0
+4/26/2020,Mobile Phone,Electronics,4,1250000 MMK,10.0,2000.0,Mandalay,Agent,Credit Card,VIP,,
+4/27/2020,Monitor,Electronics,11,625000 MMK,0.0,2750.0,Magway,Online,Cash,Retail,2.0,2.0
+4/28/2020,Monitor,Electronics,22,625000 MMK,5.0,5500.0,Bago,Agent,Mobile Pay,Wholesale,3.0,3.0
+4/29/2020,Laptop,Electronics,10,2000000 MMK,5.0,8000.0,Yangon,Agent,Mobile Pay,Retail,2.0,1.0
+4/30/2020,Office Chair,Furniture,2,375000 MMK,,300.0,Yangon,In-Store,Mobile Pay,VIP,5.0,7.0
+5/1/2020,Keyboard,Accessories,1,100000 MMK,,40.0,Mandalay,In-Store,Credit Card,Retail,,3.0
+5/2/2020,Laptop,Electronics,3,2000000 MMK,0.0,2400.0,Bago,Online,Mobile Pay,Wholesale,2.0,5.0
+5/3/2020,Laptop,Electronics,19,2000000 MMK,,15200.0,Naypyidaw,In-Store,Mobile Pay,Retail,4.0,2.0
+5/4/2020,Desk,Furniture,20,750000 MMK,5.0,6000.0,Bago,Agent,Cash,Wholesale,1.0,7.0
+5/5/2020,Keyboard,Accessories,17,100000 MMK,0.0,680.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,3.0
+5/6/2020,Keyboard,Accessories,23,100000 MMK,,920.0,Naypyidaw,In-Store,Credit Card,Retail,2.0,7.0
+5/7/2020,Mobile Phone,Electronics,20,1250000 MMK,15.0,10000.0,Yangon,Agent,Credit Card,VIP,3.0,
+5/8/2020,Mobile Phone,Electronics,20,1250000 mmk,,10000.0,Magway,In-Store,Mobile Pay,Retail,5.0,1.0
+5/9/2020,Headphones,Accessories,19,125000 MMK,10.0,950.0,Magway,Agent,Credit Card,Retail,,2.0
+5/10/2020,Office Chair,Furniture,18,375000 MMK,,2700.0,Magway,Agent,Mobile Pay,VIP,1.0,
+5/11/2020,Desk,Furniture,11,750000 MMK,0.0,3300.0,Yangon,Agent,Cash,VIP,1.0,7.0
+5/12/2020,Office Chair,Furniture,12,375000 MMK,0.0,1800.0,Naypyidaw,Agent,Mobile Pay,Retail,5.0,1.0
+5/13/2020,Headphones,Accessories,0,125000 MMK,10.0,,Yangon,In-Store,Cash,VIP,4.0,-1.0
+5/14/2020,Desk,Furniture,6,750000 MMK,0.0,1800.0,Bago,Agent,Cash,Retail,,7.0
+5/15/2020,Headphones,Accessories,14,125000 MMK,,700.0,Bago,In-Store,Credit Card,VIP,3.0,1.0
+5/16/2020,Keyboard,Accessories,23,100000 MMK,15.0,920.0,Magway,Agent,Mobile Pay,Retail,3.0,2.0
+5/17/2020,Desk,Furniture,4,750000 MMK,10.0,1200.0,Mandalay,Agent,Mobile Pay,Retail,4.0,5.0
+5/18/2020,Desk,Furniture,16,750000 MMK,0.0,4800.0,Magway,Online,Mobile Pay,Retail,4.0,2.0
+5/19/2020,Keyboard,Accessories,14,100000 MMK,5.0,560.0,Yangon,Online,Mobile Pay,Retail,,5.0
+5/20/2020,Monitor,Electronics,14,625000 MMK,0.0,3500.0,Bago,In-Store,Mobile Pay,Retail,3.0,5.0
+5/21/2020,Mobile Phone,Electronics,19,1250000 MMK,5.0,9500.0,Magway,Agent,Mobile Pay,Wholesale,2.0,2.0
+5/22/2020,Desk,Furniture,11,750000 MMK,5.0,3300.0,Yangon,Online,Mobile Pay,Retail,5.0,1.0
+5/23/2020,Laptop,Electronics,-2,2000000 MMK,5.0,,Bago,In-Store,Credit Card,Retail,2.0,1.0
+5/24/2020,Headphones,Accessories,11,125000 MMK,0.0,550.0,Yangon,Agent,Mobile Pay,Retail,,2.0
+5/25/2020,Mouse,Accessories,23,62500 MMK,0.0,575.0,Yangon,Agent,Credit Card,Wholesale,4.0,2.0
+5/26/2020,Mouse,Accessories,-1,62500 MMK,5.0,,Magway,In-Store,Mobile Pay,Retail,4.0,5.0
+5/27/2020,Monitor,Electronics,20,625000 MMK,5.0,5000.0,Bago,Agent,Credit Card,Retail,,5.0
+5/28/2020,Laptop,Electronics,4,2000000 MMK,5.0,3200.0,Magway,Online,Cash,Wholesale,2.0,
+5/29/2020,Mobile Phone,Electronics,0,1250000 MMK,5.0,,Bago,Agent,Cash,Retail,3.0,7.0
+5/30/2020,Headphones,Accessories,18,125000 MMK,15.0,900.0,Yangon,In-Store,Mobile Pay,Wholesale,,2.0
+5/31/2020,Mobile Phone,Electronics,23,1250000 MMK,5.0,11500.0,Naypyidaw,In-Store,Mobile Pay,Retail,5.0,1.0
+6/1/2020,Laptop,Electronics,4,2000000 MMK,,3200.0,Yangon,Online,Cash,Wholesale,,2.0
+6/2/2020,Office Chair,Furniture,2,375000 MMK,,300.0,Mandalay,In-Store,Cash,Retail,2.0,
+6/3/2020,Headphones,Accessories,22,125000 MMK,0.0,1100.0,Yangon,Online,Cash,Retail,4.0,7.0
+6/4/2020,Mouse,Accessories,4,62500 MMK,,100.0,Magway,In-Store,Mobile Pay,Retail,1.0,
+6/5/2020,Laptop,Electronics,24,2000000 MMK,10.0,19200.0,Bago,Agent,Mobile Pay,Wholesale,2.0,2.0
+6/6/2020,Mobile Phone,Electronics,24,1250000 MMK,15.0,12000.0,Magway,Agent,Mobile Pay,Retail,1.0,
+6/7/2020,Keyboard,Accessories,6,100000 MMK,,240.0,Yangon,In-Store,Mobile Pay,Retail,,1.0
+6/8/2020,Laptop,Electronics,11,2000000 MMK,15.0,8800.0,Naypyidaw,Agent,Credit Card,Retail,2.0,3.0
+6/9/2020,Mobile Phone,Electronics,2,1250000 MMK,10.0,1000.0,Yangon,In-Store,Mobile Pay,Wholesale,1.0,3.0
+6/10/2020,Laptop,Electronics,22,2000000 MMK,5.0,17600.0,Magway,Agent,Mobile Pay,Wholesale,4.0,
+6/11/2020,Monitor,Electronics,7,625000 MMK,15.0,1750.0,Yangon,Agent,Credit Card,Retail,3.0,-1.0
+6/12/2020,Laptop,Electronics,1,2000000 MMK,5.0,800.0,Bago,In-Store,Mobile Pay,Retail,,-1.0
+6/13/2020,Office Chair,Furniture,-2,375000 MMK,15.0,,Magway,Agent,Cash,VIP,1.0,3.0
+6/14/2020,Headphones,Accessories,13,125000 MMK,0.0,650.0,Magway,Online,Cash,VIP,2.0,
+6/15/2020,Monitor,Electronics,22,625000 MMK,5.0,5500.0,Yangon,Online,Cash,Retail,1.0,7.0
+6/16/2020,Desk,Furniture,-2,750000 MMK,10.0,,Bago,In-Store,Mobile Pay,Retail,4.0,3.0
+6/17/2020,Laptop,Electronics,21,2000000 MMK,5.0,16800.0,yangon,In-Store,Mobile Pay,Retail,3.0,5.0
+6/18/2020,Mobile Phone,Electronics,21,1250000 MMK,10.0,10500.0,Yangon,In-Store,Credit Card,VIP,5.0,-1.0
+6/19/2020,Mobile Phone,Electronics,21,1250000 MMK,15.0,10500.0,Yangon,Agent,Mobile Pay,Wholesale,,
+6/20/2020,Keyboard,Accessories,13,100000 MMK,5.0,520.0,Magway,Agent,Cash,Retail,,
+6/21/2020,Office Chair,Furniture,13,375000 MMK,0.0,1950.0,Tanintharyi,Agent,Mobile Pay,VIP,,5.0
+6/22/2020,Desk,Furniture,9,750000 MMK,0.0,2700.0,Yangon,In-Store,Mobile Pay,Wholesale,,5.0
+6/23/2020,Monitor,Electronics,8,625000 MMK,,2000.0,mandalay,Agent,Cash,VIP,2.0,1.0
+6/24/2020,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Yangon,Agent,Cash,Retail,4.0,3.0
+6/25/2020,Monitor,Electronics,18,625000 MMK,5.0,4500.0,Bago,Agent,Cash,Wholesale,2.0,
+6/26/2020,Desk,Furniture,2,750000 MMK,15.0,600.0,ygn,Online,Mobile Pay,Retail,2.0,2.0
+6/27/2020,Office Chair,Furniture,24,375000 MMK,5.0,3600.0,Naypyidaw,In-Store,Mobile Pay,VIP,5.0,5.0
+6/28/2020,Mouse,Accessories,3,62500 MMK,,75.0,Mandalay,Agent,Cash,Retail,1.0,-1.0
+6/29/2020,Mobile Phone,Electronics,-1,1250000 MMK,10.0,,Bago,In-Store,Mobile Pay,Retail,2.0,3.0
+6/30/2020,Keyboard,Accessories,-2,100000 MMK,0.0,,Bago,In-Store,Cash,Wholesale,1.0,1.0
+7/1/2020,Monitor,Electronics,8,625000 MMK,10.0,2000.0,Magway,Agent,Cash,Retail,5.0,-1.0
+7/2/2020,Monitor,Electronics,-2,625000 MMK,15.0,,Mandalay,Online,Credit Card,VIP,,2.0
+"Friday, July 3, 2020",Headphones,Accessories,7,125000 MMK,,350.0,Yangon,Online,Mobile Pay,Retail,2.0,3.0
+7/4/2020,Office Chair,Furniture,21,375000 MMK,15.0,3150.0,Mandalay,Agent,Mobile Pay,Retail,4.0,
+7/5/2020,Headphones,Accessories,22,125000 MMK,10.0,1100.0,Bago,Agent,Mobile Pay,VIP,1.0,7.0
+7/6/2020,Keyboard,Accessories,18,100000 MMK,0.0,720.0,Naypyidaw,Agent,Cash,Wholesale,,3.0
+7/7/2020,Keyboard,Accessories,12,100000 MMK,0.0,480.0,Bago,Online,Credit Card,Wholesale,,-1.0
+7/8/2020,Keyboard,Accessories,0,100000 MMK,5.0,,Yangon,Agent,Credit Card,VIP,2.0,5.0
+7/9/2020,Headphones,Accessories,2,125000 MMK,15.0,100.0,Naypyidaw,Online,Mobile Pay,Wholesale,5.0,5.0
+7/10/2020,Headphones,Accessories,14,125000 MMK,5.0,700.0,Naypyidaw,Agent,Credit Card,Retail,4.0,2.0
+7/11/2020,Mouse,Accessories,0,62500 MMK,10.0,,Bago,Agent,Mobile Pay,VIP,2.0,3.0
+7/12/2020,Office Chair,Furniture,24,375000 MMK,0.0,3600.0,Magway,In-Store,Mobile Pay,VIP,5.0,2.0
+7/13/2020,Desk,Furniture,15,750000 MMK,0.0,4500.0,Bago,In-Store,Cash,Retail,1.0,1.0
+7/14/2020,Mobile Phone,Electronics,18,1250000 MMK,,9000.0,Mandalay,Agent,Mobile Pay,VIP,,-1.0
+7/15/2020,Mouse,Accessories,19,62500 MMK,0.0,475.0,bago,Agent,Credit Card,Wholesale,,1.0
+7/16/2020,Mobile Phone,Electronics,16,1250000 MMK,15.0,8000.0,Mandalay,Agent,Cash,Retail,,3.0
+7/17/2020,Mouse,Accessories,-2,62500 MMK,10.0,,Naypyidaw,Online,Credit Card,Retail,2.0,
+7/18/2020,Laptop,Electronics,-2,2000000 MMK,5.0,,Mandalay,Online,Credit Card,VIP,5.0,
+7/19/2020,Keyboard,Accessories,19,100000 MMK,10.0,760.0,Mandalay,Agent,Cash,Wholesale,1.0,5.0
+7/20/2020,Headphones,Accessories,9,125000 MMK,15.0,450.0,Bago,Agent,Cash,Wholesale,3.0,5.0
+7/21/2020,Desk,Furniture,23,750000 MMK,,6900.0,Magway,Online,Mobile Pay,Retail,1.0,5.0
+7/22/2020,Mouse,Accessories,14,62500 MMK,10.0,350.0,npd,Online,Mobile Pay,VIP,1.0,5.0
+7/23/2020,Office Chair,Furniture,19,375000 MMK,10.0,2850.0,Mandalay,Online,Mobile Pay,Wholesale,2.0,7.0
+7/24/2020,Headphones,Accessories,23,125000 MMK,5.0,1150.0,Bago,Agent,Cash,VIP,3.0,3.0
+7/25/2020,Headphones,Accessories,1,125000 MMK,,50.0,Naypyidaw,Online,Mobile Pay,Wholesale,1.0,-1.0
+7/26/2020,Laptop,Electronics,23,2000000 MMK,10.0,18400.0,Mandalay,Online,Cash,Wholesale,3.0,2.0
+7/27/2020,Monitor,Electronics,16,625000 MMK,10.0,4000.0,Bago,Online,Mobile Pay,VIP,3.0,7.0
+7/28/2020,Laptop,Electronics,9,2000000 M.M.K,0.0,7200.0,Yangon,Agent,Cash,Retail,1.0,
+7/29/2020,Desk,Furniture,23,750000 MMK,0.0,6900.0,Bago,In-Store,Mobile Pay,VIP,3.0,7.0
+7/30/2020,Mouse,Accessories,13,62500 MMK,15.0,325.0,Mandalay,Agent,Mobile Pay,Wholesale,4.0,2.0
+7/31/2020,Desk,Furniture,4,750000 MMK,,1200.0,Magway,Online,Credit Card,VIP,1.0,
+8/1/2020,Headphones,Accessories,20,125000 m.m.k,10.0,1000.0,Naypyidaw,Agent,Credit Card,Retail,,2.0
+8/2/2020,Headphones,Accessories,18,125000 MMK,10.0,900.0,Yangon,Agent,Credit Card,Wholesale,2.0,1.0
+8/3/2020,Office Chair,Furniture,7,375000 MMK,15.0,1050.0,Mandalay,Agent,Credit Card,VIP,,2.0
+8/4/2020,Laptop,Electronics,6,2000000 MMK,15.0,4800.0,Mandalay,Agent,Mobile Pay,VIP,2.0,3.0
+8/5/2020,Laptop,Electronics,3,2000000 MMK,10.0,2400.0,Naypyidaw,Agent,Mobile Pay,Retail,1.0,1.0
+8/6/2020,Headphones,Accessories,13,125000 MMK,10.0,650.0,Tanintharyi,Online,Credit Card,Wholesale,3.0,-1.0
+8/7/2020,Mouse,Accessories,11,62500 MMK,10.0,275.0,Bago,In-Store,Mobile Pay,Wholesale,3.0,-1.0
+8/8/2020,Mobile Phone,Electronics,15,1250000 MMK,15.0,7500.0,Magway,Online,Credit Card,Retail,2.0,
+8/9/2020,Mobile Phone,Electronics,0,1250000 MMK,5.0,,Yangon,In-Store,Mobile Pay,Wholesale,5.0,7.0
+8/10/2020,Keyboard,Accessories,1,100000 MMK,,40.0,Yangon,In-Store,Mobile Pay,VIP,4.0,2.0
+8/11/2020,Desk,Furniture,12,750000 MMK,5.0,3600.0,NPD,Online,Cash,VIP,3.0,3.0
+8/12/2020,Laptop,Electronics,9,2000000 MMK,,7200.0,Magway,Agent,Mobile Pay,Retail,2.0,3.0
+8/13/2020,Desk,Furniture,1,750000 MMK,,300.0,Yangon,Agent,Credit Card,Retail,5.0,
+8/14/2020,Desk,Furniture,5,750000 MMK,15.0,1500.0,Bago,Agent,Credit Card,Wholesale,5.0,1.0
+8/15/2020,Monitor,Electronics,4,625000 MMK,0.0,1000.0,Magway,Agent,Mobile Pay,Retail,,2.0
+8/16/2020,Headphones,Accessories,11,125000 MMK,15.0,550.0,Magway,Agent,Cash,VIP,3.0,-1.0
+8/17/2020,Mouse,Accessories,21,62500 MMK,5.0,525.0,Naypyidaw,Agent,Credit Card,VIP,1.0,1.0
+8/18/2020,Desk,Furniture,24,750000 MMK,0.0,7200.0,Magway,Agent,Credit Card,Retail,1.0,
+8/19/2020,Mobile Phone,Electronics,3,1250000 MMK,0.0,1500.0,Yangon,In-Store,Mobile Pay,Retail,,3.0
+8/20/2020,Desk,Furniture,23,750000 MMK,10.0,6900.0,Bago,Agent,Mobile Pay,Retail,1.0,-1.0
+8/21/2020,Mouse,Accessories,5,62500 MMK,10.0,125.0,Yangon,In-Store,Mobile Pay,Retail,,2.0
+8/22/2020,Mobile Phone,Electronics,2,1250000 MMK,15.0,1000.0,Mandalay,In-Store,Cash,VIP,1.0,5.0
+8/23/2020,Mobile Phone,Electronics,22,1250000 MMK,,11000.0,Magway,Agent,Credit Card,VIP,1.0,-1.0
+8/24/2020,Office Chair,Furniture,19,375000 MMK,10.0,2850.0,Naypyidaw,In-Store,Credit Card,Retail,5.0,
+8/25/2020,Desk,Furniture,11,750000 MMK,10.0,3300.0,Bago,In-Store,Mobile Pay,Retail,,7.0
+8/26/2020,Monitor,Electronics,20,625000 MMK,10.0,5000.0,Naypyidaw,Online,Mobile Pay,Retail,,
+8/27/2020,Keyboard,Accessories,5,100000 MMK,15.0,200.0,Naypyidaw,Online,Cash,Retail,3.0,5.0
+8/28/2020,Desk,Furniture,13,750000 MMK,0.0,3900.0,Yangon,Agent,Credit Card,Retail,4.0,2.0
+8/29/2020,Office Chair,Furniture,22,375000 MMK,0.0,3300.0,Naypyidaw,In-Store,Cash,Wholesale,2.0,
+8/30/2020,Mobile Phone,Electronics,15,1250000 MMK,,7500.0,Yangon,In-Store,Mobile Pay,Retail,3.0,
+8/31/2020,Desk,Furniture,3,750000 MMK,15.0,900.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,1.0,2.0
+9/1/2020,Headphones,Accessories,23,125000 MMK,,1150.0,Bago,In-Store,Mobile Pay,VIP,,1.0
+9/2/2020,Keyboard,Accessories,21,100000 MMK,0.0,840.0,Yangon,Online,Credit Card,Wholesale,5.0,
+9/3/2020,Office Chair,Furniture,22,375000 MMK,5.0,3300.0,Magway,Agent,Mobile Pay,Wholesale,1.0,-1.0
+9/4/2020,Laptop,Electronics,-1,2000000 MMK,,,Naypyidaw,Agent,Mobile Pay,Wholesale,4.0,3.0
+9/5/2020,Keyboard,Accessories,10,100000 MMK,5.0,400.0,Mandalay,Agent,Mobile Pay,Wholesale,5.0,1.0
+9/6/2020,Laptop,Electronics,3,2000000 MMK,10.0,2400.0,Bago,Agent,Mobile Pay,VIP,1.0,5.0
+9/7/2020,Mouse,Accessories,1,62500 MMK,0.0,25.0,Yangon,Agent,Credit Card,Retail,3.0,3.0
+9/8/2020,Mouse,Accessories,15,62500 MMK,15.0,375.0,Bago,In-Store,Mobile Pay,Wholesale,4.0,2.0
+9/9/2020,Monitor,Electronics,7,625000 MMK,10.0,1750.0,Mandalay,Online,Mobile Pay,VIP,,1.0
+9/10/2020,Monitor,Electronics,-1,625000 MMK,0.0,,Magway,Online,Cash,Wholesale,4.0,-1.0
+9/11/2020,Desk,Furniture,13,750000 MMK,5.0,3900.0,Naypyidaw,Online,Credit Card,Wholesale,3.0,3.0
+9/12/2020,Desk,Furniture,21,750000 MMK,5.0,6300.0,Mandalay,Agent,Cash,Wholesale,1.0,3.0
+9/13/2020,Keyboard,Accessories,9,100000 MMK,,360.0,Mandalay,In-Store,Mobile Pay,Wholesale,5.0,3.0
+9/14/2020,Mouse,Accessories,19,62500 MMK,5.0,475.0,Yangon,Agent,Cash,Wholesale,,2.0
+9/15/2020,Laptop,Electronics,9,2000000 MMK,10.0,7200.0,Naypyidaw,Agent,Cash,Retail,3.0,2.0
+9/16/2020,Monitor,Electronics,2,625000 MMK,,500.0,Mandalay,In-Store,Cash,Retail,,2.0
+9/17/2020,Laptop,Electronics,7,2000000 MMK,,5600.0,Magway,Agent,Cash,VIP,,1.0
+9/18/2020,Laptop,Electronics,20,2000000 MMK,,16000.0,Mandalay,Agent,Mobile Pay,Retail,5.0,1.0
+9/19/2020,Mouse,Accessories,11,62500 MMK,10.0,275.0,Magway,In-Store,Mobile Pay,Retail,3.0,5.0
+9/20/2020,Laptop,Electronics,11,2000000 MMK,,8800.0,Naypyidaw,In-Store,Mobile Pay,Retail,5.0,2.0
+9/21/2020,Keyboard,Accessories,-2,100000 MMK,10.0,,Mandalay,In-Store,Mobile Pay,VIP,4.0,1.0
+9/22/2020,Monitor,Electronics,17,625000 MMK,10.0,4250.0,Naypyidaw,Agent,Credit Card,VIP,5.0,7.0
+9/23/2020,Mobile Phone,Electronics,15,1250000 MMK,0.0,7500.0,Bago,Agent,Cash,Retail,5.0,2.0
+9/24/2020,Keyboard,Accessories,10,100000 MMK,15.0,400.0,bago,Agent,Mobile Pay,Retail,4.0,1.0
+9/25/2020,Desk,Furniture,2,750000 MMK,15.0,600.0,Naypyidaw,Agent,Mobile Pay,Retail,1.0,5.0
+9/26/2020,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Magway,Agent,Credit Card,VIP,2.0,-1.0
+9/27/2020,Keyboard,Accessories,11,100000 MMK,10.0,440.0,Magway,Agent,Cash,VIP,2.0,-1.0
+9/28/2020,Laptop,Electronics,10,2000000 MMK,0.0,8000.0,Yangon,Agent,Credit Card,VIP,3.0,3.0
+9/29/2020,Keyboard,Accessories,2,100000 MMK,,80.0,Magway,Online,Mobile Pay,Retail,4.0,7.0
+9/30/2020,Mobile Phone,Electronics,10,1250000 MMK,,5000.0,Bago,In-Store,Mobile Pay,VIP,4.0,5.0
+10/1/2020,Laptop,Electronics,24,2000000 MMK,15.0,19200.0,Mandalay,Online,Mobile Pay,VIP,2.0,3.0
+10/2/2020,Laptop,Electronics,-1,2000000 MMK,5.0,,Magway,In-Store,Credit Card,Wholesale,5.0,3.0
+10/3/2020,Mouse,Accessories,-2,62500 MMK,,,Magway,Online,Credit Card,Retail,2.0,3.0
+10/4/2020,Keyboard,Accessories,19,100000 MMK,0.0,760.0,Mandalay,Online,Credit Card,Retail,1.0,-1.0
+10/5/2020,Desk,Furniture,17,750000 MMK,5.0,5100.0,Naypyidaw,Online,Cash,Retail,1.0,7.0
+10/6/2020,Mobile Phone,Electronics,17,1250000 ks,5.0,8500.0,Yangon,Agent,Credit Card,Retail,4.0,2.0
+10/7/2020,Mouse,Accessories,21,62500 MMK,15.0,525.0,Naypyidaw,Agent,Mobile Pay,Wholesale,1.0,-1.0
+10/8/2020,Desk,Furniture,22,750000 MMK,0.0,6600.0,Mandalay,In-Store,Cash,Wholesale,4.0,
+10/9/2020,Monitor,Electronics,20,625000 MMK,15.0,5000.0,Mandalay,Agent,Credit Card,VIP,3.0,7.0
+10/10/2020,Headphones,Accessories,19,125000 MMK,,950.0,Yangon,In-Store,Mobile Pay,VIP,4.0,2.0
+10/11/2020,Headphones,Accessories,17,125000 MMK,5.0,850.0,Yangon,Agent,Credit Card,VIP,5.0,3.0
+10/12/2020,Laptop,Electronics,8,2000000 MMK,,6400.0,Mandalay,Online,Cash,VIP,1.0,5.0
+10/13/2020,Keyboard,Accessories,21,100000 MMK,5.0,840.0,Magway,Online,Credit Card,Wholesale,1.0,1.0
+10/14/2020,Office Chair,Furniture,2,375000 MMK,5.0,300.0,Bago,Agent,Mobile Pay,Wholesale,2.0,5.0
+10/15/2020,Keyboard,Accessories,6,100000 MMK,0.0,240.0,Magway,In-Store,Mobile Pay,Retail,2.0,
+10/16/2020,Office Chair,Furniture,16,375000 MMK,0.0,2400.0,Mandalay,In-Store,Mobile Pay,VIP,1.0,3.0
+10/17/2020,Laptop,Electronics,5,2000000 MMK,15.0,4000.0,Naypyidaw,Agent,Mobile Pay,Retail,3.0,1.0
+10/18/2020,Keyboard,Accessories,5,100000 MMK,0.0,200.0,Bago,Agent,Mobile Pay,Retail,,
+10/19/2020,Desk,Furniture,9,750000 MMK,5.0,2700.0,Yangon,Agent,Credit Card,Retail,,
+10/20/2020,Desk,Furniture,17,750000 MMK,5.0,5100.0,Naypyidaw,Agent,Cash,Retail,3.0,-1.0
+10/21/2020,Mouse,Accessories,-1,62500 MMK,,,Naypyidaw,Agent,Mobile Pay,Retail,3.0,
+10/22/2020,Laptop,Electronics,5,2000000 MMK,5.0,4000.0,Magway,Online,Mobile Pay,Wholesale,5.0,5.0
+10/23/2020,Laptop,Electronics,4,2000000 MMK,0.0,3200.0,Naypyidaw,Agent,Credit Card,Retail,5.0,7.0
+10/24/2020,Office Chair,Furniture,2,375000 MMK,5.0,300.0,Bago,Agent,Mobile Pay,Retail,1.0,7.0
+10/25/2020,Mouse,Accessories,20,62500 MMK,15.0,500.0,Bago,Agent,Mobile Pay,Retail,,
+10/26/2020,Headphones,Accessories,-2,125000 MMK,5.0,,Naypyidaw,In-Store,Mobile Pay,Wholesale,2.0,3.0
+10/27/2020,Mobile Phone,Electronics,10,1250000 MMK,5.0,5000.0,Magway,In-Store,Mobile Pay,Wholesale,,-1.0
+10/28/2020,Laptop,Electronics,22,2000000 MMK,0.0,17600.0,Bago,In-Store,Credit Card,VIP,2.0,
+10/29/2020,Desk,Furniture,23,750000 MMK,5.0,6900.0,Yangon,Online,Mobile Pay,Wholesale,2.0,1.0
+10/30/2020,Mouse,Accessories,-1,62500 MMK,0.0,,Mandalay,Online,Credit Card,Retail,3.0,5.0
+10/31/2020,Keyboard,Accessories,7,100000 MMK,,280.0,Yangon,Agent,Cash,Retail,3.0,2.0
+11/1/2020,Mobile Phone,Electronics,11,1250000 MMK,0.0,5500.0,Magway,Agent,Credit Card,Retail,1.0,1.0
+11/2/2020,Desk,Furniture,14,750000 MMK,15.0,4200.0,Yangon,In-Store,Mobile Pay,VIP,4.0,7.0
+11/3/2020,Keyboard,Accessories,-1,100000 MMK,5.0,,Magway,Online,Mobile Pay,Wholesale,1.0,5.0
+11/4/2020,Keyboard,Accessories,16,100000 MMK,0.0,640.0,Mandalay,Online,Credit Card,Retail,3.0,
+11/5/2020,Mouse,Accessories,16,62500 MMK,,400.0,Magway,Agent,Credit Card,VIP,,
+11/6/2020,Mouse,Accessories,19,62500 KS,0.0,475.0,Bago,Online,Mobile Pay,VIP,3.0,1.0
+11/7/2020,Mouse,Accessories,15,62500 MMK,5.0,375.0,Naypyidaw,Agent,Mobile Pay,Retail,1.0,2.0
+11/8/2020,Headphones,Accessories,14,125000 MMK,15.0,700.0,Naypyidaw,In-Store,Credit Card,Retail,5.0,7.0
+11/9/2020,Mobile Phone,Electronics,19,1250000 MMK,,9500.0,Yangon,Online,Mobile Pay,VIP,5.0,2.0
+11/10/2020,Laptop,Electronics,24,2000000 MMK,,19200.0,Yangon,Agent,Credit Card,Retail,4.0,-1.0
+11/11/2020,Keyboard,Accessories,23,100000 MMK,5.0,920.0,Bago,Agent,Mobile Pay,VIP,3.0,
+11/12/2020,Headphones,Accessories,5,125000 MMK,0.0,250.0,Yangon,Online,Mobile Pay,VIP,,5.0
+11/13/2020,Keyboard,Accessories,8,100000 MMK,,320.0,Yangon,Online,Mobile Pay,VIP,1.0,7.0
+11/14/2020,Desk,Furniture,19,750000 MMK,5.0,5700.0,Magway,Agent,Mobile Pay,VIP,5.0,
+11/15/2020,Laptop,Electronics,11,2000000 MMK,0.0,8800.0,Mandalay,In-Store,Mobile Pay,Wholesale,3.0,3.0
+11/16/2020,Monitor,Electronics,6,625000 MMK,10.0,1500.0,Mandalay,In-Store,Mobile Pay,Retail,1.0,-1.0
+11/17/2020,Laptop,Electronics,2,2000000 MMK,10.0,1600.0,Magway,In-Store,Mobile Pay,Retail,2.0,2.0
+11/18/2020,Keyboard,Accessories,6,100000 MMK,5.0,240.0,Bago,Agent,Mobile Pay,VIP,5.0,3.0
+11/19/2020,Mouse,Accessories,19,62500 MMK,5.0,475.0,Bago,Agent,Mobile Pay,VIP,,3.0
+11/20/2020,Desk,Furniture,-1,750000 MMK,15.0,,Magway,Agent,Mobile Pay,Retail,,-1.0
+11/21/2020,Monitor,Electronics,21,625000 MMK,5.0,5250.0,Mandalay,In-Store,Mobile Pay,Retail,4.0,3.0
+11/22/2020,Desk,Furniture,8,750000 MMK,0.0,2400.0,Yangon,In-Store,Mobile Pay,Retail,4.0,3.0
+11/23/2020,Office Chair,Furniture,8,375000 MMK,10.0,1200.0,Magway,In-Store,Mobile Pay,VIP,1.0,
+11/24/2020,Mobile Phone,Electronics,-2,1250000 MMK,,,Magway,Online,Credit Card,Retail,,7.0
+11/25/2020,Laptop,Electronics,1,2000000 MMK,15.0,800.0,Magway,In-Store,Credit Card,Wholesale,2.0,7.0
+11/26/2020,Headphones,Accessories,3,125000 K.S,0.0,150.0,Naypyidaw,Agent,Cash,VIP,2.0,
+11/27/2020,Monitor,Electronics,5,625000 MMK,5.0,1250.0,Mandalay,Online,Cash,Wholesale,2.0,1.0
+11/28/2020,Desk,Furniture,0,750000 MMK,15.0,,Naypyidaw,Agent,Credit Card,VIP,,2.0
+11/29/2020,Office Chair,Furniture,14,375000 MMK,,2100.0,Naypyidaw,Online,Mobile Pay,VIP,2.0,
+11/30/2020,Mobile Phone,Electronics,17,1250000 MMK,0.0,8500.0,Magway,In-Store,Mobile Pay,Retail,4.0,5.0
+12/1/2020,Keyboard,Accessories,10,100000 MMK,,400.0,Magway,Agent,Cash,Retail,5.0,2.0
+12/2/2020,Monitor,Electronics,5,625000 MMK,5.0,1250.0,Mandalay,Agent,Cash,Wholesale,3.0,2.0
+12/3/2020,Monitor,Electronics,24,625000 MMK,10.0,6000.0,Magway,Agent,Cash,Wholesale,2.0,2.0
+12/4/2020,Office Chair,Furniture,5,375000 MMK,10.0,750.0,Naypyidaw,Online,Mobile Pay,VIP,3.0,2.0
+12/5/2020,Monitor,Electronics,24,625000 MMK,0.0,6000.0,Yangon,Agent,Cash,VIP,2.0,3.0
+12/6/2020,Keyboard,Accessories,17,100000 MMK,5.0,680.0,Yangon,Agent,Cash,Retail,1.0,
+12/7/2020,Headphones,Accessories,19,125000 MMK,10.0,950.0,Yangon,Agent,Cash,Retail,5.0,3.0
+12/8/2020,Office Chair,Furniture,2,375000 MMK,15.0,300.0,Naypyidaw,In-Store,Credit Card,Retail,5.0,5.0
+12/9/2020,Office Chair,Furniture,-2,375000 MMK,5.0,,Naypyidaw,In-Store,Credit Card,VIP,4.0,5.0
+12/10/2020,Headphones,Accessories,6,125000 MMK,15.0,300.0,Mandalay,In-Store,Credit Card,VIP,1.0,1.0
+12/11/2020,Mouse,Accessories,20,62500 MMK,0.0,500.0,Magway,In-Store,Mobile Pay,Retail,5.0,1.0
+12/12/2020,Headphones,Accessories,11,125000 MMK,5.0,550.0,nay pyi daw,In-Store,Mobile Pay,VIP,2.0,-1.0
+12/13/2020,Monitor,Electronics,11,625000 MMK,15.0,2750.0,Naypyidaw,In-Store,Mobile Pay,Retail,4.0,1.0
+12/14/2020,Monitor,Electronics,9,625000 MMK,,2250.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,4.0,2.0
+12/15/2020,Laptop,Electronics,23,2000000 MMK,10.0,18400.0,Yangon,Online,Mobile Pay,Wholesale,3.0,3.0
+12/16/2020,Keyboard,Accessories,1,100000 MMK,,40.0,Mandalay,Online,Credit Card,Retail,1.0,1.0
+12/17/2020,Headphones,Accessories,17,125000 MMK,15.0,850.0,Mandalay,Agent,Mobile Pay,Retail,4.0,7.0
+12/18/2020,Mouse,Accessories,17,62500 MMK,,425.0,Naypyidaw,Online,Cash,Retail,,-1.0
+12/19/2020,Laptop,Electronics,16,2000000 MMK,15.0,12800.0,Magway,Agent,Mobile Pay,VIP,4.0,5.0
+12/20/2020,Office Chair,Furniture,19,375000 MMK,0.0,2850.0,Naypyidaw,In-Store,Credit Card,Retail,,1.0
+12/21/2020,Mobile Phone,Electronics,6,1250000 MMK,,3000.0,Yangon,Agent,Cash,Retail,3.0,7.0
+12/22/2020,Mobile Phone,Electronics,12,1250000 MMK,15.0,6000.0,Bago,In-Store,Credit Card,VIP,2.0,-1.0
+12/23/2020,Office Chair,Furniture,6,375000 MMK,5.0,900.0,Magway,Agent,Mobile Pay,Wholesale,,-1.0
+12/24/2020,Monitor,Electronics,11,625000 MMK,5.0,2750.0,Bago,In-Store,Cash,Retail,2.0,
+12/25/2020,Mouse,Accessories,2,62500 MMK,,50.0,Mandalay,In-Store,Mobile Pay,VIP,4.0,1.0
+12/26/2020,Office Chair,Furniture,19,375000 MMK,0.0,2850.0,Mandalay,Agent,Mobile Pay,Retail,,3.0
+12/27/2020,Mobile Phone,Electronics,-2,1250000 MMK,10.0,,Naypyidaw,In-Store,Cash,Retail,4.0,-1.0
+12/28/2020,Keyboard,Accessories,21,100000 MMK,,840.0,Yangon,Agent,Credit Card,Retail,2.0,7.0
+12/29/2020,Keyboard,Accessories,22,100000 Kyats,5.0,880.0,Naypyidaw,In-Store,Mobile Pay,Retail,5.0,5.0
+12/30/2020,Monitor,Electronics,2,625000 MMK,5.0,500.0,Bago,Agent,Cash,Wholesale,3.0,1.0
+12/31/2020,Mobile Phone,Electronics,9,1250000 MMK,5.0,4500.0,Bago,Agent,Credit Card,VIP,3.0,7.0
+1/1/2021,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Mandalay,Agent,Mobile Pay,VIP,,-1.0
+1/2/2021,Headphones,Accessories,13,125000 MMK,15.0,650.0,Bago,Online,Mobile Pay,Retail,5.0,3.0
+1/3/2021,Monitor,Electronics,22,625000 MMK,,5500.0,Naypyidaw,In-Store,Cash,Wholesale,2.0,
+1/4/2021,Monitor,Electronics,18,625000 MMK,5.0,4500.0,Mandalay,In-Store,Mobile Pay,Wholesale,,
+1/5/2021,Mobile Phone,Electronics,2,1250000 MMK,5.0,1000.0,Mandalay,In-Store,Credit Card,Wholesale,3.0,2.0
+1/6/2021,Office Chair,Furniture,20,375000 MMK,10.0,3000.0,Bago,In-Store,Mobile Pay,Wholesale,5.0,-1.0
+1/7/2021,Headphones,Accessories,1,125000 MMK,10.0,50.0,Bago,In-Store,Mobile Pay,VIP,5.0,-1.0
+1/8/2021,Keyboard,Accessories,2,100000 MMK,10.0,80.0,Magway,Agent,Credit Card,Retail,5.0,-1.0
+1/9/2021,Desk,Furniture,19,750000 MMK,0.0,5700.0,Magway,Online,Mobile Pay,VIP,4.0,2.0
+1/10/2021,Monitor,Electronics,9,625000 MMK,,2250.0,Bago,In-Store,Credit Card,VIP,4.0,5.0
+1/11/2021,Keyboard,Accessories,0,100000 MMK,0.0,,Naypyidaw,In-Store,Cash,VIP,1.0,5.0
+1/12/2021,Laptop,Electronics,13,2000000 MMK,0.0,10400.0,Mandalay,Agent,Cash,VIP,4.0,7.0
+1/13/2021,Laptop,Electronics,10,2000000 MMK,0.0,8000.0,Yangon,Online,Mobile Pay,Retail,,1.0
+1/14/2021,Keyboard,Accessories,15,100000 MMK,15.0,600.0,Magway,Online,Mobile Pay,VIP,3.0,-1.0
+1/15/2021,Monitor,Electronics,17,625000 MMK,15.0,4250.0,Bago,In-Store,Cash,Retail,3.0,-1.0
+1/16/2021,Desk,Furniture,11,750000 MMK,0.0,3300.0,Naypyidaw,In-Store,Cash,Wholesale,3.0,2.0
+1/17/2021,Office Chair,Furniture,21,375000 MMK,0.0,3150.0,Yangon,Agent,Mobile Pay,VIP,1.0,-1.0
+1/18/2021,Laptop,Electronics,22,2000000 MMK,,17600.0,Yangon,In-Store,Mobile Pay,VIP,1.0,3.0
+1/19/2021,Mouse,Accessories,5,62500 MMK,10.0,125.0,Bago,In-Store,Mobile Pay,VIP,3.0,2.0
+1/20/2021,Monitor,Electronics,4,625000 MMK,10.0,1000.0,Yangon,Online,Mobile Pay,VIP,,5.0
+1/21/2021,Monitor,Electronics,10,625000 MMK,0.0,2500.0,Bago,Agent,Mobile Pay,VIP,2.0,1.0
+1/22/2021,Monitor,Electronics,15,625000 MMK,0.0,3750.0,Bago,Agent,Cash,Wholesale,4.0,3.0
+1/23/2021,Keyboard,Accessories,13,100000 MMK,5.0,520.0,Magway,In-Store,Credit Card,VIP,1.0,2.0
+1/24/2021,Laptop,Electronics,19,2000000 MMK,10.0,15200.0,Magway,Online,Mobile Pay,Retail,5.0,7.0
+1/25/2021,Keyboard,Accessories,13,100000 MMK,,520.0,Naypyidaw,Agent,Mobile Pay,VIP,,5.0
+1/26/2021,Laptop,Electronics,9,2000000 MMK,10.0,7200.0,Magway,Agent,Mobile Pay,VIP,2.0,1.0
+1/27/2021,Laptop,Electronics,18,2000000 MMK,,14400.0,Bago,Online,Mobile Pay,Retail,5.0,1.0
+1/28/2021,Headphones,Accessories,13,125000 MMK,,650.0,Magway,Agent,Cash,Wholesale,4.0,3.0
+1/29/2021,Office Chair,Furniture,14,375000 MMK,5.0,2100.0,Naypyidaw,Agent,Mobile Pay,Retail,1.0,5.0
+1/30/2021,Mobile Phone,Electronics,16,1250000 MMK,0.0,8000.0,Naypyidaw,Agent,Credit Card,Retail,4.0,2.0
+1/31/2021,Keyboard,Accessories,10,100000 MMK,,400.0,Magway,Agent,Credit Card,Retail,2.0,5.0
+2/1/2021,Monitor,Electronics,22,625000 MMK,,5500.0,Yangon,In-Store,Mobile Pay,Retail,2.0,
+2/2/2021,Desk,Furniture,4,750000 MMK,10.0,1200.0,Magway,Agent,Credit Card,Retail,,-1.0
+2/3/2021,Monitor,Electronics,5,625000 MMK,5.0,1250.0,Magway,Agent,Mobile Pay,Retail,,7.0
+2/4/2021,Keyboard,Accessories,8,100000 MMK,10.0,320.0,Yangon,Agent,Credit Card,Wholesale,3.0,7.0
+2/5/2021,Laptop,Electronics,19,2000000 MMK,15.0,15200.0,Yangon,Agent,Credit Card,Wholesale,,5.0
+2/6/2021,Monitor,Electronics,3,625000 MMK,0.0,750.0,Bago,Agent,Cash,Retail,4.0,2.0
+2/7/2021,Office Chair,Furniture,7,375000 MMK,0.0,1050.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,1.0,2.0
+2/8/2021,Laptop,Electronics,16,2000000 MMK,0.0,12800.0,Bago,In-Store,Credit Card,Retail,3.0,5.0
+2/9/2021,Mobile Phone,Electronics,17,1250000 MMK,10.0,8500.0,Bago,Agent,Mobile Pay,Retail,2.0,7.0
+"Wednesday, February 10, 2021",Laptop,Electronics,1,2000000 MMK,15.0,800.0,Naypyidaw,In-Store,Cash,Retail,4.0,3.0
+2/11/2021,Desk,Furniture,15,750000 MMK,,4500.0,Bago,Agent,Mobile Pay,VIP,1.0,3.0
+2/12/2021,Mobile Phone,Electronics,0,1250000 MMK,15.0,,Naypyidaw,Agent,Credit Card,VIP,4.0,2.0
+2/13/2021,Office Chair,Furniture,4,375000 MMK,15.0,600.0,Magway,Agent,Mobile Pay,Wholesale,1.0,3.0
+2/14/2021,Keyboard,Accessories,23,100000 MMK,10.0,920.0,Yangon,Agent,Mobile Pay,Wholesale,5.0,5.0
+2/15/2021,Mouse,Accessories,22,62500 MMK,,550.0,Naypyidaw,Agent,Cash,VIP,2.0,
+2/16/2021,Keyboard,Accessories,14,100000 MMK,10.0,560.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,3.0
+2/17/2021,Headphones,Accessories,15,125000 MMK,15.0,750.0,Yangon,Agent,Credit Card,VIP,3.0,-1.0
+2/18/2021,Desk,Furniture,12,750000 MMK,15.0,3600.0,Yangon,Online,Credit Card,Retail,2.0,1.0
+2/19/2021,Headphones,Accessories,1,125000 MMK,,50.0,Yangon,Agent,Cash,Retail,3.0,3.0
+2/20/2021,Mobile Phone,Electronics,13,1250000 MMK,5.0,6500.0,Mandalay,Agent,Cash,Retail,4.0,-1.0
+2/21/2021,Monitor,Electronics,15,625000 MMK,0.0,3750.0,Yangon,Agent,Credit Card,VIP,1.0,-1.0
+2/22/2021,Office Chair,Furniture,17,375000 MMK,0.0,2550.0,Naypyidaw,Agent,Credit Card,Wholesale,2.0,3.0
+2/23/2021,Headphones,Accessories,14,125000 MMK,15.0,700.0,Yangon,Agent,Mobile Pay,VIP,3.0,5.0
+2/24/2021,Headphones,Accessories,13,125000 MMK,,650.0,Magway,In-Store,Credit Card,VIP,1.0,2.0
+2/25/2021,Office Chair,Furniture,10,375000 MMK,0.0,1500.0,Naypyidaw,Agent,Credit Card,Retail,1.0,3.0
+2/26/2021,Laptop,Electronics,-2,2000000 MMK,15.0,,Mandalay,Online,Credit Card,Retail,4.0,7.0
+2/27/2021,Keyboard,Accessories,8,100000 MMK,10.0,320.0,Mandalay,Agent,Mobile Pay,Retail,1.0,2.0
+2/28/2021,Office Chair,Furniture,10,375000 MMK,0.0,1500.0,Bago,In-Store,Mobile Pay,Wholesale,2.0,2.0
+3/1/2021,Keyboard,Accessories,-1,100000 MMK,15.0,,Bago,Agent,Credit Card,VIP,5.0,3.0
+3/2/2021,Office Chair,Furniture,9,375000 MMK,10.0,1350.0,Bago,Online,Mobile Pay,Retail,3.0,5.0
+3/3/2021,Mouse,Accessories,7,62500 MMK,5.0,175.0,Yangon,Agent,Cash,Retail,3.0,2.0
+3/4/2021,Mouse,Accessories,13,62500 MMK,,325.0,Naypyidaw,In-Store,Mobile Pay,VIP,3.0,2.0
+3/5/2021,Laptop,Electronics,1,2000000 MMK,,800.0,Mandalay,Online,Cash,Retail,5.0,-1.0
+3/6/2021,Laptop,Electronics,15,2000000 MMK,,12000.0,Mandalay,Agent,Mobile Pay,VIP,4.0,-1.0
+3/7/2021,Headphones,Accessories,20,125000 MMK,15.0,1000.0,Bago,Online,Mobile Pay,Wholesale,1.0,5.0
+3/8/2021,Desk,Furniture,15,750000 MMK,15.0,4500.0,Bago,Online,Mobile Pay,Retail,5.0,5.0
+3/9/2021,Desk,Furniture,0,750000 MMK,15.0,,Naypyidaw,Online,Credit Card,VIP,4.0,7.0
+3/10/2021,Headphones,Accessories,-1,125000 MMK,15.0,,Bago,Agent,Mobile Pay,Retail,2.0,-1.0
+3/11/2021,Mobile Phone,Electronics,24,1250000 MMK,5.0,12000.0,Mandalay,In-Store,Cash,Retail,5.0,1.0
+3/12/2021,Monitor,Electronics,1,625000 MMK,5.0,250.0,Mandalay,In-Store,Mobile Pay,Retail,1.0,7.0
+3/13/2021,Monitor,Electronics,17,625000 MMK,,4250.0,Bago,Online,Cash,Retail,,3.0
+3/14/2021,Headphones,Accessories,5,125000 MMK,,250.0,Magway,Online,Credit Card,Retail,4.0,1.0
+3/15/2021,Mouse,Accessories,4,62500 MMK,15.0,100.0,Magway,Online,Credit Card,VIP,3.0,7.0
+3/16/2021,Headphones,Accessories,3,125000 MMK,15.0,150.0,Mandalay,Online,Mobile Pay,VIP,1.0,
+3/17/2021,Desk,Furniture,3,750000 MMK,10.0,900.0,Bago,Online,Mobile Pay,Retail,5.0,-1.0
+3/18/2021,Mouse,Accessories,23,62500 MMK,0.0,575.0,Naypyidaw,Agent,Cash,VIP,,2.0
+3/19/2021,Mouse,Accessories,20,62500 MMK,0.0,500.0,Yangon,Agent,Credit Card,Retail,3.0,3.0
+3/20/2021,Keyboard,Accessories,1,100000 MMK,0.0,40.0,Naypyidaw,Online,Cash,Retail,2.0,7.0
+3/21/2021,Laptop,Electronics,8,2000000 MMK,5.0,6400.0,Naypyidaw,In-Store,Mobile Pay,VIP,2.0,1.0
+3/22/2021,Headphones,Accessories,18,125000 MMK,15.0,900.0,Magway,In-Store,Mobile Pay,VIP,3.0,-1.0
+3/23/2021,Mouse,Accessories,0,62500 MMK,10.0,,Mandalay,Online,Mobile Pay,VIP,3.0,5.0
+3/24/2021,Monitor,Electronics,6,625000 MMK,5.0,1500.0,Yangon,In-Store,Mobile Pay,VIP,5.0,5.0
+3/25/2021,Laptop,Electronics,-2,2000000 kyats,10.0,,Mandalay,Online,Mobile Pay,VIP,,1.0
+3/26/2021,Laptop,Electronics,24,2000000 MMK,0.0,19200.0,Yangon,In-Store,Mobile Pay,Retail,3.0,
+3/27/2021,Mobile Phone,Electronics,7,1250000 MMK,5.0,3500.0,Naypyidaw,Online,Credit Card,Retail,4.0,7.0
+3/28/2021,Desk,Furniture,7,750000 MMK,10.0,2100.0,Bago,Online,Cash,VIP,2.0,3.0
+3/29/2021,Laptop,Electronics,1,2000000 MMK,0.0,800.0,Naypyidaw,Online,Cash,VIP,1.0,5.0
+3/30/2021,Mobile Phone,Electronics,19,1250000 MMK,0.0,9500.0,Magway,Online,Credit Card,Wholesale,5.0,5.0
+3/31/2021,Mobile Phone,Electronics,8,1250000 MMK,10.0,4000.0,Magway,Online,Credit Card,Wholesale,3.0,3.0
+4/1/2021,Headphones,Accessories,-2,125000 MMK,0.0,,Bago,Online,Mobile Pay,Retail,,5.0
+4/2/2021,Desk,Furniture,10,750000 MMK,0.0,3000.0,Bago,Online,Cash,VIP,1.0,7.0
+4/3/2021,Desk,Furniture,0,750000 MMK,5.0,,Mandalay,Online,Credit Card,VIP,,7.0
+4/4/2021,Desk,Furniture,21,750000 MMK,5.0,6300.0,Bago,Online,Credit Card,VIP,4.0,
+4/5/2021,Laptop,Electronics,4,2000000 MMK,15.0,3200.0,Bago,Agent,Credit Card,Retail,,2.0
+4/6/2021,Office Chair,Furniture,9,375000 MMK,0.0,1350.0,Mandalay,Agent,Mobile Pay,Wholesale,3.0,1.0
+4/7/2021,Office Chair,Furniture,7,375000 MMK,,1050.0,Magway,In-Store,Mobile Pay,Retail,3.0,-1.0
+4/8/2021,Laptop,Electronics,4,2000000 MMK,,3200.0,Yangon,Online,Mobile Pay,VIP,4.0,7.0
+4/9/2021,Keyboard,Accessories,1,100000 MMK,0.0,40.0,Mandalay,Online,Mobile Pay,Retail,3.0,5.0
+4/10/2021,Keyboard,Accessories,21,100000 MMK,0.0,840.0,Naypyidaw,Online,Mobile Pay,Retail,,2.0
+4/11/2021,Headphones,Accessories,9,125000 MMK,,450.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,7.0
+4/12/2021,Monitor,Electronics,21,625000 MMK,10.0,5250.0,Yangon,Online,Credit Card,VIP,2.0,3.0
+4/13/2021,Laptop,Electronics,10,2000000 MMK,0.0,8000.0,Yangon,In-Store,Mobile Pay,VIP,4.0,-1.0
+4/14/2021,Mobile Phone,Electronics,12,1250000 MMK,10.0,6000.0,Magway,In-Store,Cash,Retail,3.0,
+4/15/2021,Keyboard,Accessories,2,100000 MMK,15.0,80.0,Naypyidaw,Agent,Cash,Retail,,2.0
+4/16/2021,Laptop,Electronics,11,2000000 MMK,15.0,8800.0,Bago,Online,Credit Card,VIP,,1.0
+4/17/2021,Monitor,Electronics,9,625000 MMK,10.0,2250.0,Magway,Online,Mobile Pay,Retail,,3.0
+4/18/2021,Mobile Phone,Electronics,12,1250000 MMK,15.0,6000.0,Bago,Online,Mobile Pay,Retail,1.0,
+4/19/2021,Laptop,Electronics,24,2000000 MMK,15.0,19200.0,Naypyidaw,Online,Cash,Wholesale,3.0,5.0
+4/20/2021,Office Chair,Furniture,5,375000 MMK,5.0,750.0,Naypyidaw,Agent,Mobile Pay,Wholesale,5.0,7.0
+4/21/2021,Office Chair,Furniture,17,375000 MMK,10.0,2550.0,Bago,Online,Mobile Pay,Retail,5.0,5.0
+4/22/2021,Office Chair,Furniture,-2,375000 MMK,5.0,,Mandalay,Agent,Credit Card,Retail,2.0,3.0
+4/23/2021,Keyboard,Accessories,8,100000 MMK,5.0,320.0,Magway,In-Store,Mobile Pay,Retail,4.0,3.0
+4/24/2021,Headphones,Accessories,13,125000 MMK,10.0,650.0,Bago,In-Store,Mobile Pay,VIP,4.0,2.0
+4/25/2021,Mouse,Accessories,-2,62500 MMK,0.0,,Mandalay,Online,Mobile Pay,VIP,1.0,7.0
+4/26/2021,Headphones,Accessories,1,125000 MMK,10.0,50.0,Mandalay,Online,Cash,Wholesale,3.0,7.0
+4/27/2021,Keyboard,Accessories,4,100000 MMK,10.0,160.0,Bago,Online,Mobile Pay,Wholesale,1.0,5.0
+4/28/2021,Headphones,Accessories,0,125000 MMK,10.0,,Naypyidaw,Online,Mobile Pay,Wholesale,3.0,-1.0
+4/29/2021,Mouse,Accessories,3,62500 MMK,10.0,75.0,Bago,Online,Mobile Pay,Retail,5.0,3.0
+4/30/2021,Mobile Phone,Electronics,-2,1250000 MMK,0.0,,Yangon,Online,Cash,Wholesale,4.0,2.0
+5/1/2021,Mobile Phone,Electronics,12,1250000 MMK,10.0,6000.0,Yangon,In-Store,Mobile Pay,Retail,5.0,-1.0
+5/2/2021,Headphones,Accessories,11,125000 MMK,10.0,550.0,Yangon,Agent,Mobile Pay,Wholesale,1.0,1.0
+5/3/2021,Mouse,Accessories,23,62500 MMK,0.0,575.0,Mandalay,Agent,Credit Card,Retail,5.0,3.0
+5/4/2021,Mouse,Accessories,16,62500 MMK,10.0,400.0,Yangon,In-Store,Credit Card,Wholesale,1.0,1.0
+5/5/2021,Desk,Furniture,20,750000 MMK,15.0,6000.0,Magway,Online,Mobile Pay,Wholesale,2.0,
+5/6/2021,Desk,Furniture,-1,750000 MMK,10.0,,Naypyidaw,Online,Mobile Pay,VIP,3.0,
+5/7/2021,Monitor,Electronics,12,625000 MMK,10.0,3000.0,Naypyidaw,In-Store,Cash,Retail,4.0,3.0
+5/8/2021,Laptop,Electronics,20,2000000 MMK,,16000.0,Magway,Agent,Credit Card,Retail,3.0,-1.0
+5/9/2021,Keyboard,Accessories,24,100000 MMK,10.0,960.0,Naypyidaw,Online,Mobile Pay,Retail,2.0,5.0
+5/10/2021,Mobile Phone,Electronics,19,1250000 MMK,15.0,9500.0,Bago,In-Store,Mobile Pay,Retail,5.0,2.0
+5/11/2021,Office Chair,Furniture,20,375000 MMK,5.0,3000.0,Bago,In-Store,Mobile Pay,VIP,3.0,7.0
+5/12/2021,Mouse,Accessories,-1,62500 MMK,,,Mandalay,Online,Cash,VIP,4.0,1.0
+5/13/2021,Laptop,Electronics,11,2000000 MMK,,8800.0,Naypyidaw,In-Store,Cash,Retail,,
+5/14/2021,Monitor,Electronics,12,625000 MMK,10.0,3000.0,Mandalay,Online,Mobile Pay,VIP,,1.0
+5/15/2021,Headphones,Accessories,14,125000 MMK,,700.0,Magway,Online,Mobile Pay,VIP,5.0,5.0
+5/16/2021,Monitor,Electronics,22,625000 MMK,0.0,5500.0,Bago,Online,Cash,Retail,4.0,-1.0
+5/17/2021,Laptop,Electronics,-1,2000000 MMK,,,Yangon,Agent,Credit Card,Wholesale,4.0,-1.0
+5/18/2021,Office Chair,Furniture,10,375000 MMK,5.0,1500.0,Magway,Online,Credit Card,Wholesale,1.0,1.0
+5/19/2021,Mouse,Accessories,1,62500 MMK,10.0,25.0,Yangon,In-Store,Mobile Pay,Retail,4.0,-1.0
+5/20/2021,Monitor,Electronics,7,625000 MMK,,1750.0,Mandalay,Online,Cash,Retail,,5.0
+5/21/2021,Mouse,Accessories,-2,62500 MMK,15.0,,Magway,In-Store,Mobile Pay,VIP,5.0,1.0
+5/22/2021,Keyboard,Accessories,-2,100000 MMK,5.0,,Mandalay,Online,Mobile Pay,Retail,5.0,3.0
+5/23/2021,Office Chair,Furniture,3,375000 MMK,10.0,450.0,Magway,Agent,Cash,Retail,2.0,1.0
+5/24/2021,Keyboard,Accessories,-1,100000 MMK,10.0,,Bago,Online,Cash,VIP,,2.0
+5/25/2021,Mobile Phone,Electronics,9,1250000 MMK,5.0,4500.0,mdy,Online,Cash,Retail,4.0,7.0
+5/26/2021,Mouse,Accessories,5,62500 MMK,5.0,125.0,Magway,Agent,Cash,Retail,,3.0
+5/27/2021,Mouse,Accessories,24,62500 MMK,15.0,600.0,Bago,Online,Cash,VIP,1.0,7.0
+5/28/2021,Mouse,Accessories,12,62500 MMK,10.0,300.0,Mandalay,Agent,Mobile Pay,Wholesale,2.0,-1.0
+5/29/2021,Keyboard,Accessories,10,100000 MMK,,400.0,Bago,In-Store,Cash,Wholesale,3.0,7.0
+5/30/2021,Monitor,Electronics,21,625000 MMK,15.0,5250.0,Yangon,In-Store,Credit Card,Wholesale,4.0,3.0
+5/31/2021,Mouse,Accessories,19,62500 MMK,10.0,475.0,Bago,Agent,Cash,VIP,1.0,1.0
+6/1/2021,Headphones,Accessories,18,125000 MMK,,900.0,Bago,In-Store,Cash,Retail,1.0,5.0
+6/2/2021,Mouse,Accessories,21,62500 MMK,5.0,525.0,Yangon,In-Store,Mobile Pay,VIP,4.0,
+6/3/2021,Laptop,Electronics,21,2000000 MMK,15.0,16800.0,Magway,Agent,Cash,Wholesale,,-1.0
+6/4/2021,Headphones,Accessories,2,125000 KYATS,10.0,100.0,Mandalay,Online,Credit Card,Retail,,
+6/5/2021,Office Chair,Furniture,1,375000 MMK,0.0,150.0,Yangon,In-Store,Cash,Retail,2.0,5.0
+6/6/2021,Mobile Phone,Electronics,9,1250000 MMK,0.0,4500.0,Mandalay,Online,Cash,Retail,1.0,5.0
+6/7/2021,Keyboard,Accessories,12,100000 MMK,5.0,480.0,Yangon,Online,Cash,Wholesale,5.0,
+6/8/2021,Monitor,Electronics,0,625000 MMK,0.0,,Naypyidaw,In-Store,Cash,Retail,1.0,
+6/9/2021,Office Chair,Furniture,13,375000 MMK,0.0,1950.0,Mandalay,Online,Cash,VIP,4.0,
+6/10/2021,Desk,Furniture,21,750000 MMK,10.0,6300.0,Magway,In-Store,Credit Card,Retail,1.0,
+6/11/2021,Mobile Phone,Electronics,7,1250000 MMK,10.0,3500.0,Yangon,Online,Cash,Retail,3.0,7.0
+6/12/2021,Mouse,Accessories,24,62500 MMK,0.0,600.0,Magway,Online,Cash,Retail,4.0,5.0
+6/13/2021,Office Chair,Furniture,5,375000 MMK,5.0,750.0,Mandalay,Agent,Cash,VIP,4.0,-1.0
+6/14/2021,Headphones,Accessories,-2,125000 MMK,,,Yangon,Online,Credit Card,VIP,,
+6/15/2021,Office Chair,Furniture,15,375000 MMK,15.0,2250.0,Mandalay,In-Store,Mobile Pay,VIP,3.0,-1.0
+6/16/2021,Desk,Furniture,-1,750000 MMK,15.0,,Magway,In-Store,Cash,Retail,1.0,3.0
+6/17/2021,Desk,Furniture,23,750000 MMK,10.0,6900.0,Naypyidaw,In-Store,Mobile Pay,VIP,5.0,
+6/18/2021,Mobile Phone,Electronics,1,1250000 MMK,,500.0,Naypyidaw,Agent,Credit Card,Retail,3.0,
+6/19/2021,Mobile Phone,Electronics,0,1250000 MMK,5.0,,Yangon,Online,Credit Card,Retail,3.0,3.0
+6/20/2021,Mouse,Accessories,15,62500 MMK,,375.0,Magway,Online,Cash,Retail,4.0,-1.0
+6/21/2021,Keyboard,Accessories,23,100000 MMK,,920.0,Bago,In-Store,Mobile Pay,VIP,5.0,3.0
+6/22/2021,Desk,Furniture,4,750000 MMK,10.0,1200.0,Mandalay,In-Store,Mobile Pay,Wholesale,5.0,-1.0
+6/23/2021,Keyboard,Accessories,18,100000 MMK,0.0,720.0,Naypyidaw,Online,Cash,VIP,,-1.0
+6/24/2021,Monitor,Electronics,8,625000 MMK,0.0,2000.0,Bago,In-Store,Mobile Pay,VIP,3.0,5.0
+6/25/2021,Headphones,Accessories,7,125000 MMK,15.0,350.0,Naypyidaw,Online,Credit Card,VIP,1.0,7.0
+6/26/2021,Desk,Furniture,12,750000 MMK,,3600.0,Magway,Online,Mobile Pay,VIP,3.0,1.0
+6/27/2021,Desk,Furniture,5,750000 MMK,,1500.0,Magway,Agent,Cash,Retail,5.0,
+6/28/2021,Monitor,Electronics,2,625000 MMK,0.0,500.0,Magway,Online,Cash,Retail,5.0,-1.0
+6/29/2021,Desk,Furniture,16,750000 MMK,0.0,4800.0,Naypyidaw,Agent,Cash,VIP,1.0,1.0
+6/30/2021,Mouse,Accessories,11,62500 MMK,5.0,275.0,Magway,Agent,Mobile Pay,Retail,4.0,2.0
+7/1/2021,Mouse,Accessories,12,62500 MMK,15.0,300.0,Magway,In-Store,Credit Card,VIP,5.0,7.0
+7/2/2021,Mobile Phone,Electronics,1,1250000 MMK,5.0,500.0,NPD,In-Store,Cash,VIP,5.0,-1.0
+7/3/2021,Keyboard,Accessories,2,100000 MMK,,80.0,Mandalay,In-Store,Credit Card,VIP,2.0,1.0
+7/4/2021,Headphones,Accessories,14,125000 MMK,15.0,700.0,Mandalay,In-Store,Cash,Retail,2.0,1.0
+7/5/2021,Office Chair,Furniture,-2,375000 MMK,15.0,,Naypyidaw,Online,Credit Card,VIP,4.0,3.0
+7/6/2021,Laptop,Electronics,-2,2000000 MMK,,,Mandalay,In-Store,Cash,VIP,3.0,-1.0
+7/7/2021,Mouse,Accessories,11,62500 MMK,5.0,275.0,Yangon,Online,Cash,Wholesale,3.0,1.0
+7/8/2021,Desk,Furniture,2,750000 MMK,,600.0,Naypyidaw,Online,Cash,Retail,5.0,7.0
+7/9/2021,Monitor,Electronics,4,625000,0.0,1000.0,Naypyidaw,Online,Credit Card,VIP,1.0,1.0
+7/10/2021,Headphones,Accessories,0,125000 MMK,0.0,,Yangon,Online,Credit Card,Retail,5.0,
+7/11/2021,Headphones,Accessories,9,125000 MMK,10.0,450.0,Naypyidaw,Online,Cash,VIP,3.0,5.0
+7/12/2021,Headphones,Accessories,16,125000 MMK,10.0,800.0,Yangon,Online,Mobile Pay,Wholesale,3.0,1.0
+7/13/2021,Laptop,Electronics,10,2000000 MMK,5.0,8000.0,Yangon,In-Store,Credit Card,Retail,,-1.0
+7/14/2021,Mouse,Accessories,1,62500 MMK,0.0,25.0,Mandalay,In-Store,Cash,Retail,1.0,2.0
+7/15/2021,Headphones,Accessories,9,125000 MMK,15.0,450.0,Yangon,In-Store,Credit Card,Wholesale,5.0,7.0
+7/16/2021,Keyboard,Accessories,23,100000 MMK,10.0,920.0,Yangon,Online,Cash,Retail,2.0,5.0
+7/17/2021,Mobile Phone,Electronics,0,1250000 MMK,0.0,,Yangon,Online,Cash,Retail,5.0,5.0
+7/18/2021,Mouse,Accessories,21,62500 MMK,5.0,525.0,Yangon,Agent,Mobile Pay,Wholesale,4.0,7.0
+7/19/2021,Keyboard,Accessories,-2,100000 MMK,10.0,,Magway,Agent,Cash,Retail,,-1.0
+7/20/2021,Office Chair,Furniture,1,375000 MMK,5.0,150.0,Mandalay,In-Store,Cash,Retail,1.0,5.0
+7/21/2021,Office Chair,Furniture,8,375000 MMK,,1200.0,Yangon,Agent,Credit Card,Retail,4.0,-1.0
+7/22/2021,Headphones,Accessories,-2,125000 MMK,0.0,,Mandalay,Online,Cash,VIP,3.0,5.0
+7/23/2021,Keyboard,Accessories,21,100000 MMK,5.0,840.0,Magway,Online,Cash,Wholesale,3.0,1.0
+7/24/2021,Mouse,Accessories,5,62500 MMK,5.0,125.0,Bago,In-Store,Cash,Retail,5.0,7.0
+7/25/2021,Laptop,Electronics,21,2000000 MMK,,16800.0,Mandalay,In-Store,Credit Card,VIP,,7.0
+7/26/2021,Mobile Phone,Electronics,20,1250000 MMK,5.0,10000.0,Bago,Online,Cash,Retail,1.0,5.0
+7/27/2021,Mouse,Accessories,14,62500 MMK,0.0,350.0,Magway,In-Store,Cash,VIP,1.0,3.0
+7/28/2021,Laptop,Electronics,20,2000000 MMK,0.0,16000.0,Mandalay,Online,Cash,Wholesale,,5.0
+7/29/2021,Desk,Furniture,5,750000 MMK,0.0,1500.0,Mandalay,Online,Cash,Retail,5.0,2.0
+7/30/2021,Headphones,Accessories,14,125000 MMK,,700.0,Yangon,Online,Cash,Retail,3.0,
+7/31/2021,Keyboard,Accessories,10,100000 MMK,5.0,400.0,Yangon,In-Store,Cash,VIP,,-1.0
+8/1/2021,Headphones,Accessories,6,125000 MMK,,300.0,Magway,Agent,Credit Card,Retail,1.0,
+8/2/2021,Mouse,Accessories,18,62500 MMK,10.0,450.0,Naypyidaw,In-Store,Credit Card,Retail,4.0,
+8/3/2021,Laptop,Electronics,4,2000000 MMK,15.0,3200.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,7.0
+8/4/2021,Monitor,Electronics,5,625000 MMK,0.0,1250.0,Bago,Agent,Cash,Retail,4.0,3.0
+8/5/2021,Monitor,Electronics,21,625000 MMK,,5250.0,Naypyidaw,In-Store,Cash,Retail,1.0,3.0
+8/6/2021,Desk,Furniture,21,750000 MMK,0.0,6300.0,Bago,In-Store,Cash,Retail,2.0,3.0
+8/7/2021,Desk,Furniture,20,750000 MMK,,6000.0,Yangon,Online,Cash,VIP,,3.0
+8/8/2021,Office Chair,Furniture,0,375000 MMK,10.0,,Mandalay,Online,Cash,Wholesale,5.0,5.0
+8/9/2021,Monitor,Electronics,16,625000 MMK,15.0,4000.0,Bago,Online,Mobile Pay,Retail,5.0,7.0
+8/10/2021,Monitor,Electronics,3,625000 MMK,15.0,750.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,2.0
+8/11/2021,Desk,Furniture,21,750000 MMK,5.0,6300.0,Yangon,Agent,Mobile Pay,Retail,2.0,5.0
+8/12/2021,Desk,Furniture,4,750000 MMK,,1200.0,Naypyidaw,Online,Credit Card,Wholesale,3.0,-1.0
+8/13/2021,Keyboard,Accessories,22,100000 MMK,0.0,880.0,Magway,Online,Cash,Retail,4.0,3.0
+8/14/2021,Office Chair,Furniture,10,375000 MMK,15.0,1500.0,Mandalay,Online,Credit Card,Retail,,2.0
+8/15/2021,Desk,Furniture,1,750000 MMK,0.0,300.0,Yangon,Online,Credit Card,Wholesale,,1.0
+8/16/2021,Mouse,Accessories,11,62500 MMK,5.0,275.0,Mandalay,In-Store,Mobile Pay,VIP,,1.0
+8/17/2021,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Naypyidaw,Online,Credit Card,VIP,2.0,5.0
+8/18/2021,Desk,Furniture,6,750000 MMK,15.0,1800.0,Magway,In-Store,Credit Card,Wholesale,1.0,2.0
+8/19/2021,Mobile Phone,Electronics,21,1250000 MMK,,10500.0,Yangon,Agent,Mobile Pay,Wholesale,2.0,5.0
+8/20/2021,Keyboard,Accessories,6,100000 MMK,5.0,240.0,Mandalay,Online,Mobile Pay,VIP,2.0,7.0
+8/21/2021,Mobile Phone,Electronics,21,1250000 MMK,10.0,10500.0,Mandalay,Agent,Cash,Retail,,2.0
+8/22/2021,Headphones,Accessories,2,125000 MMK,5.0,100.0,Mandalay,Agent,Credit Card,Wholesale,3.0,5.0
+8/23/2021,Monitor,Electronics,10,625000 MMK,15.0,2500.0,Magway,Online,Cash,VIP,5.0,5.0
+8/24/2021,Keyboard,Accessories,8,100000 MMK,5.0,320.0,Magway,Agent,Mobile Pay,VIP,3.0,2.0
+8/25/2021,Headphones,Accessories,5,125000 MMK,10.0,250.0,Mandalay,In-Store,Cash,Retail,1.0,-1.0
+8/26/2021,Office Chair,Furniture,24,375000 MMK,,3600.0,Yangon,Online,Credit Card,Wholesale,,3.0
+8/27/2021,Mouse,Accessories,0,62500 MMK,15.0,,Bago,Online,Cash,Retail,2.0,
+8/28/2021,Desk,Furniture,4,750000 MMK,0.0,1200.0,Magway,Agent,Cash,Retail,,3.0
+8/29/2021,Headphones,Accessories,10,125000 MMK,,500.0,Magway,Online,Mobile Pay,VIP,5.0,
+8/30/2021,Headphones,Accessories,14,125000 MMK,15.0,700.0,Mandalay,Agent,Credit Card,Retail,5.0,-1.0
+8/31/2021,Laptop,Electronics,11,2000000 MMK,0.0,8800.0,Bago,Online,Mobile Pay,Retail,4.0,7.0
+9/1/2021,Mobile Phone,Electronics,16,1250000 MMK,,8000.0,Yangon,Online,Credit Card,Wholesale,2.0,5.0
+9/2/2021,Laptop,Electronics,24,2000000 MMK,15.0,19200.0,Bago,In-Store,Cash,Wholesale,3.0,2.0
+"Friday, September 3, 2021",Headphones,Accessories,0,125000 MMK,0.0,,Naypyidaw,Agent,Credit Card,VIP,1.0,7.0
+9/4/2021,Mobile Phone,Electronics,21,1250000 MMK,,10500.0,Magway,Agent,Cash,Wholesale,4.0,7.0
+9/5/2021,Mobile Phone,Electronics,22,1250000 MMK,,11000.0,Bago,Agent,Mobile Pay,Wholesale,2.0,5.0
+9/6/2021,Desk,Furniture,5,750000 MMK,0.0,1500.0,Magway,Online,Credit Card,Wholesale,3.0,5.0
+9/7/2021,Keyboard,Accessories,5,100000 MMK,0.0,200.0,Naypyidaw,Agent,Cash,Retail,4.0,7.0
+9/8/2021,Mouse,Accessories,7,62500 MMK,10.0,175.0,Yangon,Agent,Mobile Pay,Retail,5.0,
+9/9/2021,Keyboard,Accessories,16,100000 MMK,5.0,640.0,Yangon,In-Store,Cash,Retail,3.0,1.0
+9/10/2021,Monitor,Electronics,7,625000 MMK,,1750.0,Naypyidaw,In-Store,Credit Card,Retail,5.0,1.0
+9/11/2021,Office Chair,Furniture,20,375000 MMK,5.0,3000.0,Magway,Agent,Mobile Pay,Retail,1.0,-1.0
+9/12/2021,Laptop,Electronics,-1,2000000 MMK,10.0,,Yangon,In-Store,Cash,Retail,5.0,-1.0
+9/13/2021,Mouse,Accessories,24,62500 MMK,5.0,600.0,Mandalay,Online,Cash,Wholesale,,7.0
+9/14/2021,Headphones,Accessories,19,125000 MMK,15.0,950.0,Magway,Agent,Cash,VIP,1.0,3.0
+9/15/2021,Keyboard,Accessories,8,100000 MMK,10.0,320.0,Magway,Online,Cash,Wholesale,1.0,
+9/16/2021,Desk,Furniture,23,750000 MMK,10.0,6900.0,Yangon,Online,Cash,VIP,3.0,2.0
+9/17/2021,Office Chair,Furniture,6,375000 MMK,15.0,900.0,Bago,Online,Credit Card,Retail,1.0,3.0
+9/18/2021,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Bago,Online,Credit Card,Wholesale,,3.0
+9/19/2021,Mouse,Accessories,2,62500 MMK,5.0,50.0,Mandalay,Online,Cash,VIP,1.0,3.0
+9/20/2021,Mouse,Accessories,15,62500 MMK,0.0,375.0,Yangon,Agent,Cash,Retail,4.0,1.0
+9/21/2021,Laptop,Electronics,6,2000000 MMK,5.0,4800.0,Naypyidaw,Agent,Cash,VIP,1.0,1.0
+9/22/2021,Mobile Phone,Electronics,0,1250000 MMK,,,Bago,Online,Mobile Pay,Retail,4.0,3.0
+9/23/2021,Desk,Furniture,0,750000 MMK,,,Naypyidaw,Online,Cash,Retail,4.0,
+9/24/2021,Laptop,Electronics,20,2000000 MMK,10.0,16000.0,Magway,In-Store,Cash,VIP,,1.0
+9/25/2021,Mobile Phone,Electronics,3,1250000 MMK,10.0,1500.0,Yangon,In-Store,Cash,VIP,5.0,
+9/26/2021,Office Chair,Furniture,16,375000 MMK,15.0,2400.0,Naypyidaw,Online,Mobile Pay,Retail,1.0,-1.0
+9/27/2021,Keyboard,Accessories,8,100000 MMK,10.0,320.0,Magway,Agent,Mobile Pay,Retail,3.0,1.0
+9/28/2021,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Mandalay,Agent,Credit Card,Wholesale,1.0,-1.0
+9/29/2021,Mobile Phone,Electronics,14,1250000 MMK,15.0,7000.0,Naypyidaw,Agent,Credit Card,VIP,1.0,2.0
+9/30/2021,Headphones,Accessories,9,125000 MMK,10.0,450.0,Mandalay,In-Store,Mobile Pay,Retail,1.0,-1.0
+10/1/2021,Office Chair,Furniture,1,375000 MMK,5.0,150.0,Yangon,Online,Credit Card,Retail,4.0,7.0
+10/2/2021,Desk,Furniture,1,750000 MMK,,300.0,Naypyidaw,In-Store,Cash,VIP,3.0,5.0
+10/3/2021,Mouse,Accessories,1,62500 MMK,15.0,25.0,Magway,Agent,Mobile Pay,Retail,5.0,7.0
+10/4/2021,Headphones,Accessories,11,125000 MMK,0.0,550.0,Magway,Online,Credit Card,Retail,3.0,5.0
+10/5/2021,Keyboard,Accessories,21,100000 MMK,0.0,840.0,Magway,Online,Cash,Retail,1.0,2.0
+10/6/2021,Desk,Furniture,24,750000 MMK,10.0,7200.0,Yangon,Online,Credit Card,Retail,1.0,-1.0
+10/7/2021,Desk,Furniture,0,750000 MMK,0.0,,Yangon,Agent,Mobile Pay,Retail,4.0,3.0
+10/8/2021,Desk,Furniture,18,750000 MMK,,5400.0,Mandalay,Agent,Credit Card,Retail,5.0,2.0
+10/9/2021,Mouse,Accessories,17,62500 MMK,10.0,425.0,Bago,Online,Cash,Retail,,
+10/10/2021,Monitor,Electronics,-2,625000 MMK,0.0,,Sagaing,Online,Cash,VIP,4.0,5.0
+10/11/2021,Mobile Phone,Electronics,9,1250000 MMK,10.0,4500.0,Mandalay,Online,Credit Card,Wholesale,5.0,3.0
+10/12/2021,Office Chair,Furniture,-1,375000 MMK,10.0,,Naypyidaw,Online,Mobile Pay,VIP,5.0,5.0
+10/13/2021,Desk,Furniture,3,750000 MMK,,900.0,Yangon,In-Store,Mobile Pay,VIP,4.0,7.0
+10/14/2021,Mouse,Accessories,17,62500 MMK,5.0,425.0,Mandalay,Agent,Cash,VIP,1.0,2.0
+10/15/2021,Monitor,Electronics,12,625000 MMK,15.0,3000.0,Yangon,In-Store,Mobile Pay,VIP,1.0,
+10/16/2021,Mouse,Accessories,15,62500 MMK,0.0,375.0,Bago,In-Store,Cash,Retail,,
+10/17/2021,Mobile Phone,Electronics,13,1250000 MMK,10.0,6500.0,Sagaing,Agent,Credit Card,Retail,,
+10/18/2021,Mouse,Accessories,20,62500 MMK,15.0,500.0,Sagaing,Online,Cash,Wholesale,,-1.0
+10/19/2021,Headphones,Accessories,3,125000 MMK,5.0,150.0,Naypyidaw,Agent,Cash,Wholesale,4.0,7.0
+10/20/2021,Mouse,Accessories,1,62500 MMK,,25.0,Mandalay,Online,Mobile Pay,Retail,3.0,
+10/21/2021,Headphones,Accessories,15,125000 MMK,10.0,750.0,Yangon,In-Store,Cash,Retail,3.0,5.0
+10/22/2021,Keyboard,Accessories,16,100000 MMK,15.0,640.0,Bago,Online,Cash,Retail,4.0,1.0
+10/23/2021,Keyboard,Accessories,5,100000 MMK,0.0,200.0,Bago,Online,Mobile Pay,Retail,5.0,
+10/24/2021,Laptop,Electronics,14,2000000 MMK,10.0,11200.0,Sagaing,Online,Cash,Retail,1.0,-1.0
+10/25/2021,Desk,Furniture,0,750000 MMK,5.0,,Bago,Online,Cash,Retail,4.0,3.0
+10/26/2021,Keyboard,Accessories,2,100000 MMK,10.0,80.0,Bago,Online,Cash,VIP,4.0,1.0
+10/27/2021,Mobile Phone,Electronics,16,1250000 MMK,10.0,8000.0,Yangon,Agent,Cash,Retail,4.0,3.0
+10/28/2021,Laptop,Electronics,16,2000000 MMK,15.0,12800.0,Naypyidaw,Online,Credit Card,Retail,2.0,1.0
+10/29/2021,Headphones,Accessories,1,125000 MMK,0.0,50.0,Naypyidaw,In-Store,Credit Card,Retail,5.0,7.0
+10/30/2021,Keyboard,Accessories,4,100000 MMK,10.0,160.0,Yangon,In-Store,Mobile Pay,VIP,,
+10/31/2021,Mobile Phone,Electronics,7,1250000 MMK,,3500.0,Bago,Online,Cash,VIP,1.0,2.0
+11/1/2021,Mouse,Accessories,1,62500 MMK,0.0,25.0,Sagaing,In-Store,Mobile Pay,Retail,,
+11/2/2021,Desk,Furniture,13,750000 MMK,5.0,3900.0,Bago,In-Store,Credit Card,Retail,3.0,1.0
+11/3/2021,Monitor,Electronics,1,625000 MMK,0.0,250.0,Yangon,Online,Cash,Retail,4.0,2.0
+11/4/2021,Mobile Phone,Electronics,19,1250000 MMK,10.0,9500.0,Bago,Online,Mobile Pay,Wholesale,1.0,
+11/5/2021,Headphones,Accessories,21,125000 MMK,10.0,1050.0,Mandalay,Online,Cash,Retail,,7.0
+11/6/2021,Mouse,Accessories,13,62500 MMK,15.0,325.0,Naypyidaw,Agent,Cash,VIP,2.0,7.0
+11/7/2021,Laptop,Electronics,2,2000000 MMK,,1600.0,Yangon,Agent,Credit Card,Retail,5.0,3.0
+11/8/2021,Keyboard,Accessories,19,100000 MMK,10.0,760.0,Mandalay,Online,Credit Card,Wholesale,3.0,2.0
+11/9/2021,Desk,Furniture,3,750000 MMK,5.0,900.0,Naypyidaw,Agent,Mobile Pay,VIP,2.0,-1.0
+11/10/2021,Mouse,Accessories,12,62500 MMK,5.0,300.0,Bago,Online,Cash,Wholesale,2.0,5.0
+11/11/2021,Mobile Phone,Electronics,12,1250000 MMK,,6000.0,Bago,Agent,Cash,Wholesale,,5.0
+11/12/2021,Laptop,Electronics,9,2000000 MMK,15.0,7200.0,Naypyidaw,Agent,Credit Card,VIP,,7.0
+11/13/2021,Keyboard,Accessories,10,100000 MMK,5.0,400.0,Bago,In-Store,Cash,VIP,4.0,
+11/14/2021,Mobile Phone,Electronics,10,1250000 MMK,,5000.0,Naypyidaw,Online,Cash,Retail,5.0,5.0
+11/15/2021,Monitor,Electronics,14,625000 MMK,0.0,3500.0,Yangon,Agent,Mobile Pay,Retail,4.0,5.0
+11/16/2021,Keyboard,Accessories,6,100000 MMK,,240.0,Bago,Online,Cash,VIP,2.0,
+11/17/2021,Headphones,Accessories,18,125000 MMK,15.0,900.0,Naypyidaw,Online,Mobile Pay,VIP,,3.0
+11/18/2021,Headphones,Accessories,-1,125000 MMK,15.0,,Mandalay,Agent,Cash,VIP,1.0,1.0
+11/19/2021,Office Chair,Furniture,10,375000 MMK,0.0,1500.0,Sagaing,Online,Cash,Retail,2.0,5.0
+11/20/2021,Office Chair,Furniture,13,375000 MMK,,1950.0,Mandalay,In-Store,Cash,Retail,,-1.0
+11/21/2021,Headphones,Accessories,7,125000 MMK,5.0,350.0,Naypyidaw,In-Store,Cash,Wholesale,4.0,-1.0
+11/22/2021,Desk,Furniture,12,750000 MMK,,3600.0,Bago,Agent,Credit Card,Retail,,-1.0
+11/23/2021,Office Chair,Furniture,12,375000 MMK,,1800.0,Yangon,Agent,Mobile Pay,Wholesale,1.0,3.0
+11/24/2021,Office Chair,Furniture,-2,375000 MMK,5.0,,Bago,In-Store,Cash,Wholesale,5.0,-1.0
+11/25/2021,Office Chair,Furniture,11,375000 MMK,10.0,1650.0,Yangon,Agent,Mobile Pay,Retail,4.0,
+11/26/2021,Mobile Phone,Electronics,4,1250000 MMK,15.0,2000.0,Yangon,Online,Mobile Pay,Retail,4.0,1.0
+11/27/2021,Mobile Phone,Electronics,19,1250000 MMK,0.0,9500.0,Naypyidaw,Online,Credit Card,Wholesale,3.0,3.0
+11/28/2021,Desk,Furniture,24,750000 MMK,15.0,7200.0,Naypyidaw,In-Store,Cash,Retail,2.0,1.0
+11/29/2021,Laptop,Electronics,0,2000000 MMK,,,Yangon,Online,Mobile Pay,VIP,3.0,
+11/30/2021,Desk,Furniture,17,750000 MMK,15.0,5100.0,Sagaing,Online,Mobile Pay,VIP,3.0,2.0
+12/1/2021,Laptop,Electronics,4,2000000 MMK,0.0,3200.0,Bago,Online,Mobile Pay,Retail,1.0,3.0
+12/2/2021,Laptop,Electronics,16,2000000 MMK,0.0,12800.0,Sagaing,Agent,Cash,Retail,,3.0
+12/3/2021,Headphones,Accessories,21,125000 MMK,,1050.0,Sagaing,Online,Cash,VIP,3.0,5.0
+12/4/2021,Mobile Phone,Electronics,12,1250000 MMK,10.0,6000.0,Yangon,Agent,Credit Card,Retail,5.0,7.0
+12/5/2021,Monitor,Electronics,8,625000 MMK,,2000.0,Sagaing,In-Store,Cash,Retail,,5.0
+12/6/2021,Office Chair,Furniture,1,375000 MMK,5.0,150.0,Yangon,Agent,Mobile Pay,VIP,3.0,7.0
+12/7/2021,Laptop,Electronics,10,2000000 MMK,,8000.0,Yangon,In-Store,Cash,VIP,1.0,5.0
+12/8/2021,Laptop,Electronics,1,2000000 MMK,15.0,800.0,Naypyidaw,Online,Cash,Retail,3.0,2.0
+12/9/2021,Monitor,Electronics,7,625000 MMK,5.0,1750.0,Bago,Agent,Credit Card,VIP,2.0,-1.0
+12/10/2021,Office Chair,Furniture,14,375000 MMK,0.0,2100.0,Sagaing,In-Store,Cash,VIP,,2.0
+12/11/2021,Monitor,Electronics,23,625000 MMK,0.0,5750.0,Bago,Agent,Cash,Wholesale,4.0,2.0
+12/12/2021,Keyboard,Accessories,15,100000 MMK,5.0,600.0,Mandalay,In-Store,Credit Card,VIP,,3.0
+12/13/2021,Headphones,Accessories,8,125000 MMK,,400.0,Mandalay,Online,Credit Card,Retail,1.0,7.0
+12/14/2021,Mouse,Accessories,5,62500 MMK,5.0,125.0,Sagaing,Online,Mobile Pay,Retail,5.0,2.0
+12/15/2021,Desk,Furniture,14,750000 MMK,10.0,4200.0,Sagaing,In-Store,Cash,Retail,5.0,
+12/16/2021,Mobile Phone,Electronics,-2,1250000 MMK,10.0,,Mandalay,Agent,Credit Card,VIP,1.0,7.0
+12/17/2021,Keyboard,Accessories,21,100000 MMK,5.0,840.0,Bago,In-Store,Mobile Pay,VIP,1.0,5.0
+12/18/2021,Headphones,Accessories,21,125000 MMK,0.0,1050.0,Naypyidaw,Online,Credit Card,Retail,3.0,7.0
+12/19/2021,Laptop,Electronics,21,2000000 MMK,,16800.0,Sagaing,Online,Mobile Pay,Retail,4.0,-1.0
+12/20/2021,Desk,Furniture,10,750000 MMK,,3000.0,Sagaing,Online,Credit Card,Wholesale,2.0,3.0
+12/21/2021,Desk,Furniture,1,750000 MMK,5.0,300.0,Naypyidaw,In-Store,Mobile Pay,Retail,,3.0
+12/22/2021,Monitor,Electronics,3,625000 MMK,5.0,750.0,Bago,Online,Credit Card,Retail,5.0,1.0
+12/23/2021,Keyboard,Accessories,10,100000 MMK,5.0,400.0,Sagaing,Online,Cash,VIP,,2.0
+12/24/2021,Mouse,Accessories,20,62500 MMK,15.0,500.0,Bago,Online,Cash,VIP,5.0,
+12/25/2021,Laptop,Electronics,5,2000000 MMK,,4000.0,Mandalay,In-Store,Credit Card,VIP,3.0,7.0
+12/26/2021,Monitor,Electronics,12,625000 MMK,,3000.0,Naypyidaw,Online,Mobile Pay,Retail,,
+12/27/2021,Mouse,Accessories,10,62500 MMK,0.0,250.0,Sagaing,In-Store,Credit Card,Retail,1.0,2.0
+12/28/2021,Keyboard,Accessories,6,100000 MMK,0.0,240.0,Yangon,Online,Mobile Pay,Wholesale,1.0,5.0
+12/29/2021,Mobile Phone,Electronics,-1,1250000 MMK,5.0,,Bago,Online,Cash,Wholesale,2.0,2.0
+12/30/2021,Mobile Phone,Electronics,15,1250000 MMK,0.0,7500.0,Mandalay,Online,Cash,VIP,3.0,3.0
+12/31/2021,Office Chair,Furniture,19,375000 MMK,,2850.0,Yangon,Agent,Cash,Retail,3.0,
+1/1/2022,Desk,Furniture,8,750000 MMK,,2400.0,Yangon,Online,Cash,VIP,2.0,
+1/2/2022,Desk,Furniture,22,750000 MMK,5.0,6600.0,Naypyidaw,Online,Credit Card,VIP,,2.0
+1/3/2022,Mobile Phone,Electronics,19,1250000 MMK,0.0,9500.0,Yangon,Online,Cash,Retail,3.0,5.0
+1/4/2022,Laptop,Electronics,6,2000000 MMK,,4800.0,Mandalay,Agent,Cash,Retail,3.0,7.0
+1/5/2022,Office Chair,Furniture,3,375000 MMK,,450.0,Yangon,Online,Credit Card,Retail,5.0,3.0
+1/6/2022,Monitor,Electronics,10,625000 MMK,5.0,2500.0,Mandalay,Agent,Cash,Retail,2.0,
+1/7/2022,Office Chair,Furniture,10,375000 MMK,5.0,1500.0,Sagaing,Online,Cash,Retail,2.0,-1.0
+1/8/2022,Office Chair,Furniture,24,375000 MMK,5.0,3600.0,Mandalay,Agent,Credit Card,Retail,2.0,1.0
+1/9/2022,Monitor,Electronics,12,625000 MMK,0.0,3000.0,Mandalay,In-Store,Credit Card,Retail,,5.0
+1/10/2022,Monitor,Electronics,17,625000 MMK,10.0,4250.0,Bago,Agent,Credit Card,Retail,5.0,-1.0
+1/11/2022,Desk,Furniture,22,750000 MMK,10.0,6600.0,Sagaing,Online,Credit Card,Retail,2.0,7.0
+1/12/2022,Mouse,Accessories,10,62500 MMK,15.0,250.0,Yangon,In-Store,Mobile Pay,VIP,,-1.0
+1/13/2022,Headphones,Accessories,20,125000 MMK,15.0,1000.0,Naypyidaw,Agent,Mobile Pay,Retail,,-1.0
+1/14/2022,Office Chair,Furniture,8,375000 MMK,,1200.0,Sagaing,Online,Cash,VIP,1.0,1.0
+1/15/2022,Laptop,Electronics,22,2000000 MMK,15.0,17600.0,Naypyidaw,Agent,Credit Card,Retail,1.0,7.0
+1/16/2022,Laptop,Electronics,20,2000000 MMK,10.0,16000.0,Bago,Online,Cash,Retail,3.0,2.0
+1/17/2022,Laptop,Electronics,23,2000000 MMK,5.0,18400.0,Bago,In-Store,Credit Card,VIP,2.0,1.0
+1/18/2022,Desk,Furniture,19,750000 MMK,,5700.0,Sagaing,In-Store,Credit Card,Retail,5.0,5.0
+1/19/2022,Monitor,Electronics,14,625000 MMK,10.0,3500.0,Mandalay,In-Store,Cash,Retail,2.0,3.0
+1/20/2022,Monitor,Electronics,1,625000 MMK,0.0,250.0,Yangon,In-Store,Cash,Wholesale,4.0,2.0
+1/21/2022,Headphones,Accessories,3,125000 MMK,0.0,150.0,Mandalay,In-Store,Cash,Wholesale,,2.0
+1/22/2022,Office Chair,Furniture,8,375000 MMK,0.0,1200.0,Yangon,Online,Cash,Retail,2.0,3.0
+1/23/2022,Desk,Furniture,19,750000 MMK,,5700.0,Sagaing,In-Store,Mobile Pay,Wholesale,3.0,2.0
+1/24/2022,Mobile Phone,Electronics,6,1250000 MMK,,3000.0,Naypyidaw,In-Store,Cash,Retail,5.0,
+1/25/2022,Keyboard,Accessories,9,100000 MMK,,360.0,Naypyidaw,In-Store,Cash,Wholesale,1.0,-1.0
+1/26/2022,Mouse,Accessories,-1,62500 MMK,10.0,,Bago,In-Store,Credit Card,Retail,2.0,
+1/27/2022,Headphones,Accessories,18,125000 MMK,0.0,900.0,Bago,In-Store,Mobile Pay,Wholesale,4.0,2.0
+1/28/2022,Desk,Furniture,15,750000 MMK,0.0,4500.0,Mandalay,Agent,Credit Card,Wholesale,2.0,-1.0
+1/29/2022,Office Chair,Furniture,20,375000 MMK,10.0,3000.0,Mandalay,Online,Credit Card,Retail,,5.0
+1/30/2022,Keyboard,Accessories,15,100000 MMK,5.0,600.0,Naypyidaw,Online,Credit Card,Retail,,-1.0
+1/31/2022,Mobile Phone,Electronics,11,1250000 MMK,5.0,5500.0,Naypyidaw,Online,Cash,Wholesale,,2.0
+2/1/2022,Headphones,Accessories,21,125000 MMK,15.0,1050.0,Naypyidaw,Online,Credit Card,Retail,1.0,5.0
+2/2/2022,Desk,Furniture,21,750000 MMK,,6300.0,Sagaing,Online,Mobile Pay,Wholesale,,5.0
+2/3/2022,Monitor,Electronics,20,625000 MMK,10.0,5000.0,Sagaing,Online,Cash,VIP,5.0,3.0
+2/4/2022,Laptop,Electronics,1,2000000 MMK,10.0,800.0,Mandalay,Agent,Cash,Retail,3.0,3.0
+2/5/2022,Office Chair,Furniture,0,375000 MMK,15.0,,Sagaing,Online,Credit Card,Wholesale,5.0,2.0
+2/6/2022,Desk,Furniture,6,750000 MMK,0.0,1800.0,Sagaing,Agent,Mobile Pay,Wholesale,3.0,-1.0
+2/7/2022,Laptop,Electronics,22,2000000 MMK,15.0,17600.0,Yangon,Online,Cash,VIP,4.0,-1.0
+2/8/2022,Headphones,Accessories,11,125000 MMK,0.0,550.0,Bago,In-Store,Cash,VIP,3.0,7.0
+2/9/2022,Laptop,Electronics,18,2000000 MMK,0.0,14400.0,Mandalay,Online,Cash,Retail,1.0,3.0
+2/10/2022,Office Chair,Furniture,20,375000 MMK,,3000.0,Yangon,Online,Mobile Pay,Retail,5.0,3.0
+2/11/2022,Keyboard,Accessories,22,100000 MMK,10.0,880.0,Naypyidaw,In-Store,Credit Card,Wholesale,1.0,
+2/12/2022,Mobile Phone,Electronics,6,1250000 MMK,10.0,3000.0,Bago,In-Store,Cash,Wholesale,4.0,5.0
+2/13/2022,Office Chair,Furniture,22,375000 MMK,,3300.0,Bago,Online,Cash,VIP,4.0,
+2/14/2022,Keyboard,Accessories,14,100000 MMK,10.0,560.0,Sagaing,Online,Mobile Pay,VIP,5.0,7.0
+2/15/2022,Laptop,Electronics,6,2000000 MMK,0.0,4800.0,Naypyidaw,Agent,Cash,Retail,3.0,2.0
+2/16/2022,Monitor,Electronics,19,625000 MMK,0.0,4750.0,Bago,In-Store,Cash,VIP,4.0,7.0
+2/17/2022,Office Chair,Furniture,11,375000 MMK,,1650.0,Yangon,Online,Cash,VIP,3.0,1.0
+2/18/2022,Headphones,Accessories,7,125000 MMK,,350.0,Yangon,Online,Credit Card,VIP,5.0,7.0
+2/19/2022,Monitor,Electronics,15,625000 MMK,10.0,3750.0,Sagaing,In-Store,Mobile Pay,Retail,4.0,2.0
+2/20/2022,Laptop,Electronics,11,2000000 MMK,5.0,8800.0,Sagaing,In-Store,Cash,VIP,5.0,
+2/21/2022,Office Chair,Furniture,8,375000 MMK,,1200.0,Bago,Online,Cash,Wholesale,5.0,5.0
+2/22/2022,Keyboard,Accessories,1,100000 MMK,15.0,40.0,Sagaing,In-Store,Cash,Retail,3.0,-1.0
+2/23/2022,Office Chair,Furniture,14,375000 MMK,0.0,2100.0,Bago,Agent,Credit Card,VIP,1.0,5.0
+2/24/2022,Mobile Phone,Electronics,22,1250000 MMK,0.0,11000.0,Sagaing,Online,Credit Card,Retail,5.0,2.0
+2/25/2022,Monitor,Electronics,9,625000 MMK,5.0,2250.0,Sagaing,Online,Cash,Retail,4.0,7.0
+2/26/2022,Keyboard,Accessories,3,100000 MMK,5.0,120.0,Yangon,Agent,Cash,Retail,4.0,2.0
+2/27/2022,Mouse,Accessories,12,62500 MMK,15.0,300.0,Mandalay,Online,Mobile Pay,VIP,2.0,
+2/28/2022,Keyboard,Accessories,24,100000 MMK,,960.0,Mandalay,In-Store,Cash,VIP,,-1.0
+3/1/2022,Mobile Phone,Electronics,23,1250000 MMK,15.0,11500.0,Sagaing,Online,Cash,Wholesale,4.0,3.0
+3/2/2022,Mouse,Accessories,4,62500 MMK,5.0,100.0,Yangon,Agent,Cash,Retail,1.0,3.0
+3/3/2022,Keyboard,Accessories,12,100000 MMK,10.0,480.0,Mandalay,Online,Credit Card,Retail,1.0,2.0
+3/4/2022,Laptop,Electronics,24,2000000 MMK,,19200.0,Sagaing,Online,Cash,Retail,3.0,3.0
+3/5/2022,Desk,Furniture,21,750000 MMK,15.0,6300.0,Sagaing,Online,Cash,Retail,2.0,1.0
+3/6/2022,Mouse,Accessories,17,62500 MMK,10.0,425.0,Mandalay,Online,Mobile Pay,Retail,1.0,7.0
+3/7/2022,Mouse,Accessories,17,62500 MMK,10.0,425.0,Mandalay,Online,Mobile Pay,Retail,1.0,7.0
+3/8/2022,Mouse,Accessories,5,62500 MMK,5.0,125.0,Sagaing,Online,Mobile Pay,Retail,3.0,
+3/9/2022,Laptop,Electronics,23,2000000 MMK,,18400.0,Bago,Agent,Mobile Pay,Retail,2.0,1.0
+"Thursday, March 10, 2022",Mouse,Accessories,3,62500 MMK,15.0,75.0,Yangon,In-Store,Mobile Pay,Wholesale,,-1.0
+3/11/2022,Mouse,Accessories,6,62500 MMK,15.0,150.0,Sagaing,Agent,Mobile Pay,VIP,4.0,
+3/12/2022,Office Chair,Furniture,2,375000 MMK,10.0,300.0,Bago,In-Store,Mobile Pay,Retail,3.0,7.0
+3/13/2022,Desk,Furniture,20,750000 MMK,5.0,6000.0,Bago,Online,Cash,Retail,4.0,1.0
+3/14/2022,Mouse,Accessories,16,62500 MMK,10.0,400.0,Naypyidaw,Agent,Mobile Pay,Retail,4.0,-1.0
+3/15/2022,Office Chair,Furniture,1,375000 MMK,10.0,150.0,Yangon,In-Store,Credit Card,VIP,2.0,5.0
+3/16/2022,Office Chair,Furniture,9,375000 MMK,0.0,1350.0,Mandalay,Online,Cash,Retail,3.0,
+3/17/2022,Keyboard,Accessories,19,100000 MMK,15.0,760.0,Yangon,Agent,Cash,Retail,,-1.0
+3/18/2022,Laptop,Electronics,17,2000000 MMK,15.0,13600.0,Mandalay,In-Store,Mobile Pay,VIP,,
+3/19/2022,Headphones,Accessories,13,125000 MMK,10.0,650.0,Bago,Online,Cash,Retail,4.0,-1.0
+3/20/2022,Desk,Furniture,11,750000 MMK,,3300.0,Naypyidaw,In-Store,Cash,Retail,2.0,3.0
+3/21/2022,Monitor,Electronics,11,625000 MMK,0.0,2750.0,Bago,In-Store,Mobile Pay,Retail,5.0,-1.0
+3/22/2022,Office Chair,Furniture,7,375000 MMK,5.0,1050.0,Yangon,In-Store,Cash,VIP,3.0,2.0
+3/23/2022,Headphones,Accessories,22,125000 MMK,5.0,1100.0,Mandalay,Online,Cash,VIP,4.0,5.0
+3/24/2022,Laptop,Electronics,4,2000000 MMK,5.0,3200.0,Yangon,Online,Cash,VIP,1.0,7.0
+3/25/2022,Office Chair,Furniture,21,375000 MMK,0.0,3150.0,Bago,Online,Cash,Wholesale,5.0,5.0
+3/26/2022,Monitor,Electronics,4,625000 MMK,15.0,1000.0,Sagaing,Agent,Cash,Retail,,-1.0
+3/27/2022,Mobile Phone,Electronics,23,1250000 MMK,15.0,11500.0,Naypyidaw,Agent,Cash,Retail,2.0,5.0
+3/28/2022,Office Chair,Furniture,8,375000 MMK,0.0,1200.0,Sagaing,Agent,Credit Card,Retail,3.0,7.0
+3/29/2022,Headphones,Accessories,23,125000 MMK,0.0,1150.0,Sagaing,Online,Credit Card,Retail,1.0,7.0
+3/30/2022,Laptop,Electronics,14,2000000 MMK,15.0,11200.0,Bago,In-Store,Cash,VIP,,1.0
+3/31/2022,Monitor,Electronics,10,625000 MMK,10.0,2500.0,Mandalay,Online,Cash,Retail,2.0,5.0
+4/1/2022,Mobile Phone,Electronics,10,1250000 MMK,,5000.0,Yangon,Online,Cash,VIP,1.0,7.0
+4/2/2022,Desk,Furniture,22,750000 MMK,0.0,6600.0,Mandalay,In-Store,Cash,VIP,2.0,2.0
+4/3/2022,Mobile Phone,Electronics,-2,1250000 MMK,5.0,,Sagaing,Online,Cash,Wholesale,2.0,3.0
+4/4/2022,Office Chair,Furniture,6,375000 MMK,5.0,900.0,Bago,Agent,Cash,Wholesale,3.0,2.0
+4/5/2022,Headphones,Accessories,0,125000 MMK,10.0,,Bago,Online,Credit Card,VIP,1.0,7.0
+4/6/2022,Mouse,Accessories,7,62500 MMK,10.0,175.0,Mandalay,Online,Credit Card,Wholesale,,2.0
+4/7/2022,Mouse,Accessories,9,62500 MMK,5.0,225.0,Bago,In-Store,Credit Card,Wholesale,5.0,1.0
+4/8/2022,Office Chair,Furniture,22,375000 MMK,5.0,3300.0,Bago,Agent,Cash,Wholesale,,-1.0
+4/9/2022,Mouse,Accessories,12,62500 MMK,10.0,300.0,Mandalay,Online,Cash,VIP,2.0,1.0
+4/10/2022,Mouse,Accessories,3,62500 MMK,0.0,75.0,Naypyidaw,Online,Cash,Retail,4.0,3.0
+4/11/2022,Mouse,Accessories,-2,62500 MMK,0.0,,Mandalay,In-Store,Credit Card,Retail,5.0,2.0
+4/12/2022,Desk,Furniture,13,750000 MMK,5.0,3900.0,Sagaing,Online,Credit Card,Wholesale,,3.0
+4/13/2022,Keyboard,Accessories,2,100000 MMK,,80.0,Yangon,Online,Cash,VIP,3.0,7.0
+4/14/2022,Laptop,Electronics,23,2000000 MMK,10.0,18400.0,Yangon,Agent,Cash,Retail,4.0,1.0
+4/15/2022,Office Chair,Furniture,19,375000 MMK,10.0,2850.0,Sagaing,Online,Cash,Wholesale,5.0,3.0
+4/16/2022,Office Chair,Furniture,23,375000 MMK,10.0,3450.0,Yangon,Agent,Cash,Wholesale,5.0,1.0
+4/17/2022,Monitor,Electronics,21,625000 MMK,,5250.0,Sagaing,In-Store,Mobile Pay,Retail,5.0,3.0
+4/18/2022,Office Chair,Furniture,16,375000 MMK,0.0,2400.0,Bago,Agent,Credit Card,Retail,4.0,2.0
+4/19/2022,Mobile Phone,Electronics,14,1250000 MMK,15.0,7000.0,Sagaing,Agent,Mobile Pay,VIP,2.0,
+4/20/2022,Mouse,Accessories,5,62500 MMK,15.0,125.0,Naypyidaw,Online,Credit Card,VIP,1.0,3.0
+4/21/2022,Desk,Furniture,5,750000 MMK,15.0,1500.0,Sagaing,Agent,Cash,VIP,,
+4/22/2022,Mobile Phone,Electronics,15,1250000 MMK,15.0,7500.0,Mandalay,Online,Credit Card,Wholesale,3.0,2.0
+4/23/2022,Monitor,Electronics,3,625000 MMK,5.0,750.0,Naypyidaw,In-Store,Mobile Pay,Retail,2.0,2.0
+4/24/2022,Monitor,Electronics,23,625000 MMK,15.0,5750.0,Mandalay,Agent,Mobile Pay,Wholesale,,1.0
+4/25/2022,Office Chair,Furniture,2,375000 MMK,5.0,300.0,Mandalay,Online,Cash,Wholesale,4.0,3.0
+4/26/2022,Office Chair,Furniture,14,375000 MMK,5.0,2100.0,Yangon,Online,Cash,Wholesale,2.0,
+4/27/2022,Desk,Furniture,6,750000 MMK,0.0,1800.0,Mandalay,In-Store,Mobile Pay,Retail,2.0,7.0
+4/28/2022,Keyboard,Accessories,14,100000 MMK,10.0,560.0,Naypyidaw,Online,Credit Card,Retail,4.0,1.0
+4/29/2022,Headphones,Accessories,20,125000 MMK,,1000.0,Yangon,Online,Mobile Pay,Wholesale,,
+4/30/2022,Keyboard,Accessories,13,100000 MMK,5.0,520.0,Sagaing,Online,Cash,Wholesale,5.0,
+5/1/2022,Laptop,Electronics,13,2000000 MMK,10.0,10400.0,Mandalay,In-Store,Cash,VIP,3.0,5.0
+5/2/2022,Mouse,Accessories,11,62500 MMK,10.0,275.0,Yangon,In-Store,Cash,VIP,5.0,1.0
+5/3/2022,Keyboard,Accessories,5,100000 MMK,10.0,200.0,Sagaing,Online,Mobile Pay,Retail,3.0,
+5/4/2022,Office Chair,Furniture,12,375000 MMK,5.0,1800.0,Mandalay,Agent,Cash,Retail,,1.0
+5/5/2022,Keyboard,Accessories,21,100000 MMK,5.0,840.0,Sagaing,Online,Mobile Pay,Wholesale,3.0,
+5/6/2022,Mouse,Accessories,21,62500 MMK,15.0,525.0,Mandalay,Agent,Cash,VIP,5.0,2.0
+5/7/2022,Mouse,Accessories,21,62500 MMK,5.0,525.0,Sagaing,Online,Cash,Wholesale,2.0,7.0
+5/8/2022,Desk,Furniture,5,750000 MMK,0.0,1500.0,Yangon,Online,Cash,VIP,1.0,
+5/9/2022,Office Chair,Furniture,23,375000 MMK,,3450.0,Bago,Online,Mobile Pay,Retail,4.0,-1.0
+5/10/2022,Headphones,Accessories,16,125000 MMK,5.0,800.0,Naypyidaw,Online,Cash,VIP,2.0,5.0
+5/11/2022,Office Chair,Furniture,17,375000 MMK,10.0,2550.0,Yangon,Agent,Credit Card,Wholesale,3.0,7.0
+5/12/2022,Desk,Furniture,-1,750000 MMK,15.0,,Naypyidaw,Online,Credit Card,Retail,1.0,-1.0
+5/13/2022,Monitor,Electronics,15,625000 MMK,0.0,3750.0,Yangon,In-Store,Mobile Pay,VIP,3.0,5.0
+5/14/2022,Office Chair,Furniture,11,375000 MMK,15.0,1650.0,Bago,Online,Cash,VIP,3.0,
+5/15/2022,Office Chair,Furniture,11,375000 MMK,15.0,1650.0,Yangon,Online,Cash,Wholesale,5.0,
+5/16/2022,Mouse,Accessories,9,62500 MMK,,225.0,Yangon,In-Store,Mobile Pay,Wholesale,4.0,5.0
+5/17/2022,Office Chair,Furniture,12,375000 MMK,5.0,1800.0,Naypyidaw,Agent,Cash,Wholesale,5.0,
+5/18/2022,Laptop,Electronics,7,2000000 MMK,5.0,5600.0,Naypyidaw,In-Store,Cash,Wholesale,3.0,-1.0
+5/19/2022,Mobile Phone,Electronics,6,1250000 MMK,0.0,3000.0,Sagaing,Online,Mobile Pay,Wholesale,,
+5/20/2022,Monitor,Electronics,9,625000 MMK,5.0,2250.0,Yangon,Online,Cash,Wholesale,2.0,1.0
+5/21/2022,Keyboard,Accessories,10,100000 MMK,0.0,400.0,Mandalay,Online,Mobile Pay,VIP,4.0,7.0
+5/22/2022,Monitor,Electronics,21,625000 MMK,0.0,5250.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,3.0,7.0
+5/23/2022,Keyboard,Accessories,3,100000 MMK,15.0,120.0,Yangon,Online,Mobile Pay,Wholesale,3.0,
+5/24/2022,Laptop,Electronics,12,2000000 MMK,15.0,9600.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,4.0,3.0
+5/25/2022,Keyboard,Accessories,21,100000 MMK,5.0,840.0,Mandalay,Agent,Mobile Pay,Wholesale,4.0,-1.0
+5/26/2022,Laptop,Electronics,7,2000000 MMK,15.0,5600.0,Mandalay,Online,Credit Card,Retail,4.0,-1.0
+5/27/2022,Monitor,Electronics,14,625000 MMK,15.0,3500.0,Bago,Online,Mobile Pay,Wholesale,,-1.0
+5/28/2022,Office Chair,Furniture,13,375000 MMK,10.0,1950.0,Sagaing,In-Store,Cash,VIP,2.0,7.0
+5/29/2022,Mouse,Accessories,24,62500 MMK,10.0,600.0,Sagaing,Online,Cash,VIP,4.0,3.0
+5/30/2022,Headphones,Accessories,3,125000 MMK,0.0,150.0,Mandalay,Agent,Cash,VIP,5.0,2.0
+5/31/2022,Desk,Furniture,18,750000 MMK,0.0,5400.0,Naypyidaw,In-Store,Cash,Wholesale,,3.0
+6/1/2022,Mobile Phone,Electronics,22,1250000 MMK,10.0,11000.0,Bago,Agent,Cash,Wholesale,4.0,-1.0
+6/2/2022,Monitor,Electronics,24,625000 MMK,15.0,6000.0,Bago,Online,Cash,Wholesale,,7.0
+6/3/2022,Keyboard,Accessories,7,100000 MMK,5.0,280.0,Mandalay,Online,Credit Card,Wholesale,4.0,2.0
+6/4/2022,Laptop,Electronics,14,2000000 MMK,10.0,11200.0,Sagaing,Agent,Cash,Wholesale,3.0,1.0
+6/5/2022,Mouse,Accessories,23,62500 MMK,0.0,575.0,Yangon,Online,Cash,Retail,4.0,
+6/6/2022,Monitor,Electronics,-2,625000 MMK,10.0,,Naypyidaw,In-Store,Credit Card,Wholesale,,7.0
+6/7/2022,Mobile Phone,Electronics,23,1250000 MMK,10.0,11500.0,Bago,In-Store,Mobile Pay,Retail,1.0,1.0
+6/8/2022,Laptop,Electronics,-2,2000000 MMK,10.0,,Naypyidaw,In-Store,Credit Card,Wholesale,,-1.0
+6/9/2022,Office Chair,Furniture,-2,375000 MMK,,,Sagaing,Online,Cash,Wholesale,1.0,2.0
+6/10/2022,Desk,Furniture,10,750000 MMK,0.0,3000.0,Yangon,In-Store,Credit Card,Wholesale,,5.0
+6/11/2022,Mobile Phone,Electronics,22,1250000 MMK,15.0,11000.0,Bago,Online,Cash,Wholesale,3.0,5.0
+6/12/2022,Mouse,Accessories,10,62500 MMK,,250.0,Sagaing,Online,Credit Card,Wholesale,5.0,3.0
+6/13/2022,Laptop,Electronics,21,2000000 MMK,0.0,16800.0,Bago,Online,Mobile Pay,VIP,3.0,1.0
+6/14/2022,Mobile Phone,Electronics,6,1250000 MMK,,3000.0,Yangon,In-Store,Cash,Wholesale,,5.0
+6/15/2022,Headphones,Accessories,3,125000 MMK,,150.0,Naypyidaw,Agent,Credit Card,Retail,2.0,3.0
+6/16/2022,Laptop,Electronics,21,2000000 MMK,10.0,16800.0,Naypyidaw,Agent,Cash,Wholesale,4.0,1.0
+6/17/2022,Laptop,Electronics,6,2000000 MMK,5.0,4800.0,Naypyidaw,In-Store,Credit Card,Wholesale,,7.0
+6/18/2022,Keyboard,Accessories,5,100000 MMK,5.0,200.0,Bago,Agent,Mobile Pay,Wholesale,4.0,7.0
+6/19/2022,Desk,Furniture,12,750000 MMK,5.0,3600.0,Mandalay,Online,Cash,VIP,1.0,-1.0
+6/20/2022,Keyboard,Accessories,2,100000 MMK,,80.0,Naypyidaw,In-Store,Credit Card,Wholesale,3.0,2.0
+6/21/2022,Mouse,Accessories,1,62500 MMK,5.0,25.0,Yangon,In-Store,Cash,Wholesale,4.0,3.0
+6/22/2022,Headphones,Accessories,16,125000 MMK,,800.0,Mandalay,In-Store,Mobile Pay,Retail,5.0,1.0
+6/23/2022,Laptop,Electronics,18,2000000 MMK,15.0,14400.0,Naypyidaw,Online,Mobile Pay,Wholesale,4.0,1.0
+6/24/2022,Desk,Furniture,5,750000 MMK,10.0,1500.0,Mandalay,Agent,Credit Card,VIP,,1.0
+6/25/2022,Headphones,Accessories,24,125000 MMK,0.0,1200.0,Naypyidaw,In-Store,Cash,Wholesale,4.0,3.0
+6/26/2022,Mobile Phone,Electronics,13,1250000 MMK,5.0,6500.0,Yangon,In-Store,Mobile Pay,Wholesale,5.0,1.0
+6/27/2022,Desk,Furniture,2,750000 MMK,10.0,600.0,Yangon,Online,Mobile Pay,Wholesale,5.0,
+6/28/2022,Desk,Furniture,11,750000 MMK,10.0,3300.0,Sagaing,Agent,Mobile Pay,Wholesale,,1.0
+6/29/2022,Desk,Furniture,1,750000 MMK,5.0,300.0,Bago,In-Store,Credit Card,Retail,3.0,2.0
+6/30/2022,Mobile Phone,Electronics,22,1250000 MMK,15.0,11000.0,Mandalay,Agent,Cash,Retail,3.0,1.0
+7/1/2022,Monitor,Electronics,-2,625000 MMK,15.0,,Mandalay,Online,Credit Card,Retail,4.0,2.0
+7/2/2022,Office Chair,Furniture,9,375000 MMK,15.0,1350.0,Bago,In-Store,Credit Card,VIP,2.0,5.0
+7/3/2022,Office Chair,Furniture,7,375000 MMK,5.0,1050.0,Bago,In-Store,Credit Card,Wholesale,,2.0
+7/4/2022,Monitor,Electronics,17,625000 MMK,0.0,4250.0,Yangon,In-Store,Cash,VIP,3.0,2.0
+7/5/2022,Monitor,Electronics,17,625000 MMK,0.0,4250.0,Mandalay,Online,Credit Card,Wholesale,1.0,5.0
+7/6/2022,Keyboard,Accessories,-1,100000 MMK,15.0,,Mandalay,Agent,Credit Card,VIP,,5.0
+7/7/2022,Headphones,Accessories,19,125000 MMK,10.0,950.0,Yangon,Online,Credit Card,VIP,4.0,2.0
+7/8/2022,Mouse,Accessories,21,62500 MMK,15.0,525.0,Sagaing,In-Store,Cash,VIP,4.0,1.0
+7/9/2022,Monitor,Electronics,13,625000 MMK,10.0,3250.0,Sagaing,In-Store,Mobile Pay,Wholesale,4.0,7.0
+7/10/2022,Headphones,Accessories,14,125000 MMK,15.0,700.0,Naypyidaw,Agent,Cash,Wholesale,3.0,3.0
+7/11/2022,Desk,Furniture,16,750000 MMK,10.0,4800.0,Mandalay,In-Store,Cash,Retail,,2.0
+7/12/2022,Office Chair,Furniture,-1,375000 MMK,15.0,,Naypyidaw,Agent,Cash,Wholesale,,1.0
+7/13/2022,Mouse,Accessories,16,62500 MMK,10.0,400.0,Sagaing,Agent,Cash,Wholesale,2.0,5.0
+7/14/2022,Mouse,Accessories,7,62500 MMK,5.0,175.0,Naypyidaw,Agent,Mobile Pay,Wholesale,3.0,7.0
+7/15/2022,Keyboard,Accessories,2,100000 MMK,0.0,80.0,Mandalay,Online,Credit Card,Wholesale,5.0,1.0
+7/16/2022,Monitor,Electronics,22,625000 MMK,5.0,5500.0,Bago,In-Store,Mobile Pay,Wholesale,3.0,1.0
+7/17/2022,Headphones,Accessories,23,125000 MMK,0.0,1150.0,Naypyidaw,Agent,Credit Card,Retail,3.0,7.0
+7/18/2022,Headphones,Accessories,6,125000 MMK,10.0,300.0,Bago,In-Store,Cash,Wholesale,4.0,3.0
+7/19/2022,Monitor,Electronics,4,625000 MMK,,1000.0,Naypyidaw,In-Store,Cash,Wholesale,,-1.0
+7/20/2022,Laptop,Electronics,14,2000000 MMK,10.0,11200.0,Yangon,Online,Credit Card,VIP,4.0,
+7/21/2022,Mobile Phone,Electronics,4,1250000 MMK,,2000.0,Yangon,In-Store,Credit Card,Wholesale,2.0,7.0
+7/22/2022,Office Chair,Furniture,14,375000 MMK,,2100.0,Naypyidaw,Agent,Mobile Pay,Wholesale,4.0,7.0
+7/23/2022,Laptop,Electronics,15,2000000 MMK,10.0,12000.0,Bago,Agent,Credit Card,VIP,4.0,1.0
+7/24/2022,Mobile Phone,Electronics,6,1250000 MMK,0.0,3000.0,Yangon,Agent,Credit Card,Wholesale,3.0,5.0
+7/25/2022,Mouse,Accessories,6,62500 MMK,0.0,150.0,Mandalay,Agent,Mobile Pay,Retail,2.0,1.0
+7/26/2022,Office Chair,Furniture,17,375000 MMK,,2550.0,Mandalay,In-Store,Cash,Retail,3.0,-1.0
+7/27/2022,Desk,Furniture,-2,750000 MMK,0.0,,Yangon,In-Store,Cash,Retail,,5.0
+7/28/2022,Laptop,Electronics,23,2000000 MMK,,18400.0,Naypyidaw,Online,Credit Card,Wholesale,3.0,5.0
+7/29/2022,Laptop,Electronics,1,2000000 MMK,0.0,800.0,Yangon,Agent,Cash,Wholesale,4.0,-1.0
+7/30/2022,Headphones,Accessories,15,125000 MMK,5.0,750.0,Naypyidaw,In-Store,Cash,Retail,5.0,2.0
+7/31/2022,Office Chair,Furniture,24,375000 MMK,,3600.0,Bago,In-Store,Cash,Wholesale,,
+8/1/2022,Mouse,Accessories,10,62500 MMK,5.0,250.0,Mandalay,Agent,Credit Card,Wholesale,5.0,5.0
+8/2/2022,Office Chair,Furniture,2,375000 MMK,5.0,300.0,Mandalay,Online,Credit Card,Retail,5.0,
+8/3/2022,Headphones,Accessories,0,125000 MMK,15.0,,Yangon,In-Store,Cash,Wholesale,3.0,1.0
+8/4/2022,Office Chair,Furniture,-1,375000 MMK,0.0,,Yangon,In-Store,Cash,VIP,2.0,3.0
+8/5/2022,Keyboard,Accessories,10,100000 MMK,10.0,400.0,Mandalay,Online,Credit Card,Wholesale,2.0,3.0
+8/6/2022,Laptop,Electronics,6,2000000 MMK,5.0,4800.0,Sagaing,In-Store,Cash,VIP,5.0,7.0
+8/7/2022,Laptop,Electronics,-1,2000000 MMK,,,Yangon,In-Store,Mobile Pay,VIP,3.0,-1.0
+8/8/2022,Mouse,Accessories,15,62500 MMK,0.0,375.0,Sagaing,Online,Credit Card,VIP,1.0,2.0
+8/9/2022,Mouse,Accessories,21,62500 MMK,5.0,525.0,Sagaing,In-Store,Mobile Pay,VIP,3.0,-1.0
+8/10/2022,Office Chair,Furniture,5,375000 MMK,15.0,750.0,Bago,Online,Cash,Retail,,5.0
+8/11/2022,Office Chair,Furniture,20,375000 MMK,5.0,3000.0,Yangon,In-Store,Mobile Pay,Retail,4.0,1.0
+8/12/2022,Mouse,Accessories,24,62500 MMK,5.0,600.0,Yangon,Online,Cash,Wholesale,,1.0
+8/13/2022,Keyboard,Accessories,20,100000 MMK,10.0,800.0,Naypyidaw,Online,Cash,Wholesale,3.0,3.0
+8/14/2022,Keyboard,Accessories,2,100000 MMK,10.0,80.0,Sagaing,Agent,Credit Card,Wholesale,2.0,2.0
+8/15/2022,Desk,Furniture,8,750000 MMK,,2400.0,Sagaing,Agent,Mobile Pay,VIP,1.0,1.0
+8/16/2022,Mouse,Accessories,17,62500 MMK,5.0,425.0,Mandalay,In-Store,Credit Card,VIP,4.0,7.0
+8/17/2022,Desk,Furniture,22,750000 MMK,15.0,6600.0,Naypyidaw,Online,Cash,Wholesale,4.0,5.0
+8/18/2022,Mobile Phone,Electronics,21,1250000 MMK,15.0,10500.0,Bago,In-Store,Mobile Pay,Wholesale,2.0,1.0
+8/19/2022,Headphones,Accessories,19,125000 MMK,,950.0,Mandalay,Online,Mobile Pay,VIP,,5.0
+8/20/2022,Monitor,Electronics,7,625000 MMK,0.0,1750.0,Bago,In-Store,Mobile Pay,Retail,2.0,1.0
+8/21/2022,Desk,Furniture,6,750000 MMK,,1800.0,Yangon,Online,Cash,Wholesale,4.0,5.0
+8/22/2022,Mouse,Accessories,2,62500 MMK,5.0,50.0,Mandalay,In-Store,Credit Card,Retail,2.0,7.0
+8/23/2022,Desk,Furniture,12,750000 MMK,10.0,3600.0,Naypyidaw,In-Store,Cash,Retail,5.0,3.0
+8/24/2022,Office Chair,Furniture,15,375000 MMK,15.0,2250.0,Naypyidaw,In-Store,Credit Card,Wholesale,3.0,5.0
+8/25/2022,Monitor,Electronics,7,625000 MMK,5.0,1750.0,Naypyidaw,In-Store,Mobile Pay,VIP,4.0,
+8/26/2022,Mobile Phone,Electronics,5,1250000 MMK,5.0,2500.0,Naypyidaw,In-Store,Mobile Pay,VIP,5.0,
+8/27/2022,Office Chair,Furniture,23,375000 MMK,5.0,3450.0,Bago,Online,Cash,Wholesale,,-1.0
+8/28/2022,Desk,Furniture,18,750000 MMK,5.0,5400.0,Naypyidaw,Agent,Credit Card,Retail,2.0,2.0
+8/29/2022,Mouse,Accessories,6,62500 MMK,,150.0,Bago,In-Store,Credit Card,Wholesale,5.0,2.0
+8/30/2022,Mobile Phone,Electronics,-2,1250000 MMK,0.0,,Sagaing,In-Store,Credit Card,VIP,2.0,
+8/31/2022,Office Chair,Furniture,23,375000 MMK,15.0,3450.0,Sagaing,In-Store,Cash,Wholesale,5.0,-1.0
+9/1/2022,Laptop,Electronics,15,2000000 MMK,0.0,12000.0,Mandalay,In-Store,Mobile Pay,VIP,1.0,-1.0
+9/2/2022,Keyboard,Accessories,17,100000 MMK,10.0,680.0,Yangon,In-Store,Mobile Pay,VIP,4.0,
+9/3/2022,Monitor,Electronics,12,625000 MMK,10.0,3000.0,Naypyidaw,In-Store,Cash,Wholesale,3.0,2.0
+9/4/2022,Office Chair,Furniture,7,375000 MMK,10.0,1050.0,Yangon,In-Store,Cash,Wholesale,4.0,-1.0
+9/5/2022,Headphones,Accessories,4,125000 MMK,5.0,200.0,Yangon,In-Store,Mobile Pay,VIP,5.0,3.0
+9/6/2022,Desk,Furniture,7,750000 MMK,10.0,2100.0,Mandalay,Online,Cash,Wholesale,2.0,1.0
+9/7/2022,Monitor,Electronics,17,625000 MMK,10.0,4250.0,Mandalay,Online,Cash,VIP,,5.0
+9/8/2022,Mobile Phone,Electronics,2,1250000 MMK,0.0,1000.0,Bago,Agent,Mobile Pay,VIP,1.0,
+9/9/2022,Laptop,Electronics,16,2000000 MMK,15.0,12800.0,Naypyidaw,In-Store,Cash,Retail,1.0,5.0
+9/10/2022,Monitor,Electronics,6,625000 MMK,,1500.0,Mandalay,Online,Credit Card,VIP,1.0,1.0
+9/11/2022,Keyboard,Accessories,15,100000 MMK,,600.0,Yangon,Online,Mobile Pay,Retail,1.0,1.0
+9/12/2022,Keyboard,Accessories,7,100000 MMK,0.0,280.0,Yangon,In-Store,Mobile Pay,Retail,1.0,1.0
+9/13/2022,Mouse,Accessories,18,62500 MMK,,450.0,Yangon,Online,Cash,Wholesale,,2.0
+9/14/2022,Headphones,Accessories,9,125000 MMK,10.0,450.0,Mandalay,Agent,Mobile Pay,Wholesale,1.0,1.0
+9/15/2022,Desk,Furniture,3,750000 MMK,5.0,900.0,Bago,In-Store,Cash,VIP,,5.0
+9/16/2022,Office Chair,Furniture,23,375000 MMK,10.0,3450.0,Sagaing,In-Store,Cash,Wholesale,5.0,5.0
+9/17/2022,Keyboard,Accessories,15,100000 MMK,,600.0,Sagaing,In-Store,Cash,Wholesale,5.0,5.0
+9/18/2022,Office Chair,Furniture,6,375000 MMK,,900.0,Sagaing,Online,Cash,Retail,3.0,1.0
+9/19/2022,Monitor,Electronics,4,625000 MMK,15.0,1000.0,Naypyidaw,Agent,Cash,Wholesale,2.0,3.0
+9/20/2022,Keyboard,Accessories,11,100000 MMK,10.0,440.0,Bago,In-Store,Cash,Wholesale,5.0,5.0
+9/21/2022,Headphones,Accessories,12,125000 MMK,,600.0,Yangon,In-Store,Cash,VIP,,-1.0
+9/22/2022,Desk,Furniture,8,750000 MMK,5.0,2400.0,Bago,In-Store,Credit Card,Wholesale,,7.0
+9/23/2022,Mobile Phone,Electronics,18,1250000 MMK,0.0,9000.0,Yangon,Online,Mobile Pay,Wholesale,5.0,-1.0
+9/24/2022,Mouse,Accessories,5,62500 MMK,15.0,125.0,Bago,In-Store,Cash,Wholesale,4.0,1.0
+9/25/2022,Keyboard,Accessories,20,100000 MMK,5.0,800.0,Bago,In-Store,Credit Card,VIP,3.0,2.0
+9/26/2022,Mobile Phone,Electronics,19,1250000 MMK,15.0,9500.0,Naypyidaw,Online,Cash,Retail,1.0,1.0
+9/27/2022,Mouse,Accessories,8,62500 MMK,5.0,200.0,Mandalay,In-Store,Cash,Wholesale,4.0,1.0
+9/28/2022,Mouse,Accessories,11,62500 MMK,5.0,275.0,Mandalay,In-Store,Cash,Wholesale,1.0,1.0
+9/29/2022,Office Chair,Furniture,10,375000 MMK,10.0,1500.0,Mandalay,Online,Cash,Wholesale,1.0,
+9/30/2022,Office Chair,Furniture,6,375000 MMK,,900.0,Naypyidaw,Agent,Credit Card,VIP,2.0,5.0
+10/1/2022,Office Chair,Furniture,0,375000 MMK,,,Yangon,In-Store,Cash,Wholesale,3.0,7.0
+10/2/2022,Headphones,Accessories,3,125000 MMK,,150.0,Naypyidaw,In-Store,Mobile Pay,Retail,5.0,2.0
+10/3/2022,Monitor,Electronics,10,625000 MMK,15.0,2500.0,Bago,Online,Credit Card,Wholesale,4.0,-1.0
+10/4/2022,Laptop,Electronics,19,2000000 MMK,10.0,15200.0,Naypyidaw,In-Store,Credit Card,VIP,2.0,2.0
+10/5/2022,Office Chair,Furniture,10,375000 MMK,0.0,1500.0,Mandalay,In-Store,Credit Card,Wholesale,2.0,-1.0
+10/6/2022,Headphones,Accessories,17,125000 MMK,,850.0,Naypyidaw,Online,Credit Card,Wholesale,5.0,3.0
+10/7/2022,Headphones,Accessories,-2,125000 MMK,5.0,,Bago,Agent,Mobile Pay,Wholesale,1.0,-1.0
+10/8/2022,Laptop,Electronics,9,2000000 MMK,0.0,7200.0,Sagaing,In-Store,Cash,VIP,3.0,
+10/9/2022,Mobile Phone,Electronics,8,1250000 MMK,10.0,4000.0,Sagaing,In-Store,Credit Card,VIP,1.0,3.0
+"Monday, October 10, 2022",Keyboard,Accessories,7,100000 MMK,0.0,280.0,Naypyidaw,In-Store,Credit Card,Retail,2.0,-1.0
+10/11/2022,Mouse,Accessories,20,62500 MMK,10.0,500.0,Sagaing,Agent,Cash,Retail,5.0,7.0
+10/12/2022,Mouse,Accessories,3,62500 MMK,,75.0,Mandalay,Agent,Mobile Pay,Retail,,1.0
+10/13/2022,Laptop,Electronics,15,2000000 MMK,0.0,12000.0,Sagaing,Online,Credit Card,Retail,4.0,3.0
+10/14/2022,Keyboard,Accessories,4,100000 MMK,,160.0,Bago,Online,Credit Card,Wholesale,,2.0
+10/15/2022,Monitor,Electronics,6,625000 MMK,5.0,1500.0,Bago,In-Store,Credit Card,Wholesale,3.0,7.0
+10/16/2022,Desk,Furniture,11,750000 MMK,10.0,3300.0,Bago,Agent,Credit Card,Wholesale,3.0,
+10/17/2022,Mouse,Accessories,18,62500 MMK,0.0,450.0,Sagaing,In-Store,Credit Card,Wholesale,4.0,1.0
+10/18/2022,Mouse,Accessories,6,62500 MMK,,150.0,Mandalay,In-Store,Credit Card,Wholesale,3.0,5.0
+10/19/2022,Mobile Phone,Electronics,6,1250000 MMK,10.0,3000.0,Yangon,Agent,Mobile Pay,Retail,5.0,2.0
+10/20/2022,Monitor,Electronics,2,625000 MMK,,500.0,Mandalay,Online,Mobile Pay,Wholesale,2.0,-1.0
+10/21/2022,Mouse,Accessories,20,62500 MMK,,500.0,Yangon,Online,Credit Card,Wholesale,2.0,
+10/22/2022,Keyboard,Accessories,23,100000 MMK,10.0,920.0,Mandalay,In-Store,Credit Card,Retail,,2.0
+10/23/2022,Mouse,Accessories,9,62500 MMK,5.0,225.0,Mandalay,Agent,Cash,Wholesale,5.0,5.0
+10/24/2022,Mobile Phone,Electronics,2,1250000 MMK,15.0,1000.0,Mandalay,Online,Credit Card,Wholesale,4.0,
+10/25/2022,Laptop,Electronics,12,2000000 MMK,,9600.0,Mandalay,Agent,Credit Card,Wholesale,,7.0
+10/26/2022,Mobile Phone,Electronics,18,1250000 MMK,15.0,9000.0,Naypyidaw,Agent,Credit Card,Wholesale,3.0,7.0
+10/27/2022,Desk,Furniture,19,750000 MMK,10.0,5700.0,Mandalay,In-Store,Mobile Pay,Retail,1.0,1.0
+10/28/2022,Mouse,Accessories,15,62500 MMK,,375.0,Sagaing,Online,Credit Card,Wholesale,,
+10/29/2022,Laptop,Electronics,23,2000000 MMK,5.0,18400.0,Naypyidaw,Online,Credit Card,Wholesale,4.0,-1.0
+10/30/2022,Monitor,Electronics,21,625000 MMK,15.0,5250.0,Naypyidaw,Online,Cash,Wholesale,2.0,5.0
+10/31/2022,Keyboard,Accessories,11,100000 MMK,10.0,440.0,Mandalay,Agent,Mobile Pay,Retail,5.0,-1.0
+11/1/2022,Mouse,Accessories,17,62500 MMK,0.0,425.0,Bago,In-Store,Credit Card,Wholesale,3.0,2.0
+11/2/2022,Desk,Furniture,11,750000 MMK,15.0,3300.0,Sagaing,Online,Credit Card,Retail,1.0,3.0
+11/3/2022,Mobile Phone,Electronics,9,1250000 MMK,5.0,4500.0,Sagaing,Agent,Mobile Pay,VIP,2.0,
+11/4/2022,Monitor,Electronics,8,625000 MMK,0.0,2000.0,Naypyidaw,In-Store,Cash,VIP,1.0,
+11/5/2022,Keyboard,Accessories,24,100000 MMK,10.0,960.0,Yangon,Agent,Mobile Pay,Wholesale,2.0,7.0
+11/6/2022,Mobile Phone,Electronics,5,1250000 MMK,,2500.0,Mandalay,Online,Credit Card,Wholesale,3.0,
+11/7/2022,Office Chair,Furniture,-2,375000 MMK,,,Mandalay,In-Store,Credit Card,VIP,2.0,1.0
+11/8/2022,Desk,Furniture,24,750000 MMK,5.0,7200.0,Mandalay,In-Store,Credit Card,Wholesale,3.0,7.0
+11/9/2022,Monitor,Electronics,12,625000 MMK,,3000.0,Mandalay,Agent,Mobile Pay,Wholesale,1.0,
+11/10/2022,Laptop,Electronics,0,2000000 MMK,10.0,,Yangon,Agent,Credit Card,Retail,3.0,-1.0
+11/11/2022,Mouse,Accessories,11,62500 MMK,,275.0,Yangon,Agent,Mobile Pay,Wholesale,3.0,
+11/12/2022,Mouse,Accessories,3,62500 MMK,,75.0,Sagaing,In-Store,Mobile Pay,Wholesale,2.0,1.0
+11/13/2022,Mouse,Accessories,16,62500 MMK,5.0,400.0,Bago,Agent,Cash,Retail,,2.0
+11/14/2022,Headphones,Accessories,22,125000 MMK,0.0,1100.0,Yangon,Agent,Cash,Wholesale,2.0,
+11/15/2022,Keyboard,Accessories,10,100000 MMK,,400.0,Naypyidaw,In-Store,Credit Card,Wholesale,4.0,1.0
+11/16/2022,Headphones,Accessories,4,125000 MMK,,200.0,Yangon,In-Store,Cash,VIP,4.0,7.0
+11/17/2022,Desk,Furniture,14,750000 MMK,0.0,4200.0,Mandalay,In-Store,Mobile Pay,Wholesale,2.0,2.0
+11/18/2022,Desk,Furniture,8,750000 MMK,15.0,2400.0,Yangon,Agent,Cash,Wholesale,2.0,1.0
+11/19/2022,Headphones,Accessories,13,125000 MMK,15.0,650.0,Yangon,Agent,Cash,Wholesale,1.0,2.0
+11/20/2022,Laptop,Electronics,24,2000000 MMK,10.0,19200.0,Bago,Agent,Cash,Retail,5.0,1.0
+11/21/2022,Desk,Furniture,4,750000 MMK,10.0,1200.0,Sagaing,Online,Credit Card,Retail,1.0,1.0
+11/22/2022,Desk,Furniture,19,750000 MMK,5.0,5700.0,Mandalay,In-Store,Credit Card,Wholesale,4.0,5.0
+11/23/2022,Mobile Phone,Electronics,10,1250000 MMK,0.0,5000.0,Bago,In-Store,Credit Card,Wholesale,4.0,5.0
+11/24/2022,Keyboard,Accessories,2,100000 MMK,15.0,80.0,Mandalay,Online,Credit Card,Retail,,-1.0
+11/25/2022,Mouse,Accessories,5,62500 MMK,5.0,125.0,Naypyidaw,Online,Credit Card,Wholesale,1.0,
+11/26/2022,Office Chair,Furniture,17,375000 MMK,5.0,2550.0,Mandalay,In-Store,Mobile Pay,VIP,3.0,7.0
+11/27/2022,Desk,Furniture,17,750000 MMK,10.0,5100.0,Bago,Agent,Mobile Pay,Retail,4.0,-1.0
+11/28/2022,Laptop,Electronics,4,2000000 MMK,15.0,3200.0,Mandalay,Agent,Cash,Retail,2.0,
+11/29/2022,Mobile Phone,Electronics,6,1250000 MMK,5.0,3000.0,Yangon,Agent,Credit Card,VIP,,-1.0
+11/30/2022,Desk,Furniture,9,750000 MMK,0.0,2700.0,Sagaing,In-Store,Credit Card,Wholesale,5.0,2.0
+12/1/2022,Laptop,Electronics,21,2000000 MMK,15.0,16800.0,Yangon,Online,Mobile Pay,Wholesale,1.0,5.0
+12/2/2022,Office Chair,Furniture,7,375000 MMK,15.0,1050.0,Naypyidaw,Agent,Cash,Wholesale,3.0,1.0
+12/3/2022,Mouse,Accessories,15,62500 MMK,,375.0,Yangon,Online,Mobile Pay,Wholesale,,2.0
+12/4/2022,Monitor,Electronics,-1,625000 MMK,15.0,,Naypyidaw,Online,Cash,Wholesale,,-1.0
+12/5/2022,Mobile Phone,Electronics,22,1250000 MMK,15.0,11000.0,Yangon,Agent,Mobile Pay,Wholesale,3.0,3.0
+12/6/2022,Monitor,Electronics,8,625000 MMK,5.0,2000.0,Mandalay,In-Store,Credit Card,Retail,1.0,5.0
+12/7/2022,Laptop,Electronics,1,2000000 MMK,10.0,800.0,Yangon,In-Store,Credit Card,Wholesale,3.0,1.0
+12/8/2022,Monitor,Electronics,-1,625000 MMK,10.0,,Bago,In-Store,Credit Card,Wholesale,1.0,7.0
+12/9/2022,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Yangon,Agent,Credit Card,Retail,5.0,1.0
+12/10/2022,Headphones,Accessories,1,125000 MMK,,50.0,Naypyidaw,In-Store,Credit Card,Wholesale,3.0,
+12/11/2022,Headphones,Accessories,24,125000 MMK,0.0,1200.0,Naypyidaw,Agent,Credit Card,Wholesale,,5.0
+12/12/2022,Keyboard,Accessories,9,100000 MMK,0.0,360.0,Yangon,In-Store,Mobile Pay,Wholesale,,-1.0
+12/13/2022,Mobile Phone,Electronics,8,1250000 MMK,10.0,4000.0,Sagaing,In-Store,Credit Card,Retail,5.0,1.0
+12/14/2022,Keyboard,Accessories,7,100000 MMK,10.0,280.0,Bago,Agent,Mobile Pay,Wholesale,,3.0
+12/15/2022,Office Chair,Furniture,2,375000 MMK,,300.0,Bago,In-Store,Credit Card,Wholesale,2.0,5.0
+12/16/2022,Mouse,Accessories,10,62500 MMK,5.0,250.0,Bago,Online,Mobile Pay,VIP,3.0,3.0
+12/17/2022,Mobile Phone,Electronics,6,1250000 MMK,15.0,3000.0,Naypyidaw,In-Store,Credit Card,Retail,3.0,
+12/18/2022,Keyboard,Accessories,12,100000 MMK,15.0,480.0,Sagaing,In-Store,Cash,Retail,3.0,7.0
+12/19/2022,Monitor,Electronics,1,625000 MMK,5.0,250.0,Naypyidaw,In-Store,Mobile Pay,Retail,4.0,
+12/20/2022,Mobile Phone,Electronics,18,1250000 MMK,,9000.0,Yangon,Agent,Credit Card,Wholesale,5.0,
+12/21/2022,Headphones,Accessories,24,125000 MMK,,1200.0,Bago,In-Store,Cash,Retail,2.0,7.0
+12/22/2022,Keyboard,Accessories,14,100000 MMK,5.0,560.0,Sagaing,In-Store,Credit Card,Wholesale,4.0,7.0
+12/23/2022,Monitor,Electronics,12,625000 MMK,,3000.0,Sagaing,Agent,Cash,Retail,2.0,5.0
+12/24/2022,Office Chair,Furniture,8,375000 MMK,0.0,1200.0,Mandalay,In-Store,Cash,VIP,2.0,1.0
+12/25/2022,Monitor,Electronics,3,625000 MMK,,750.0,Mandalay,Agent,Credit Card,Wholesale,5.0,-1.0
+12/26/2022,Office Chair,Furniture,2,375000 MMK,5.0,300.0,Bago,Agent,Credit Card,VIP,2.0,1.0
+12/27/2022,Mobile Phone,Electronics,15,1250000 MMK,,7500.0,Sagaing,In-Store,Mobile Pay,VIP,5.0,5.0
+12/28/2022,Monitor,Electronics,8,625000 MMK,0.0,2000.0,Mandalay,In-Store,Mobile Pay,Wholesale,,3.0
+12/29/2022,Desk,Furniture,2,750000 MMK,0.0,600.0,Bago,Online,Credit Card,Wholesale,1.0,2.0
+12/30/2022,Mouse,Accessories,20,62500 MMK,0.0,500.0,Yangon,Agent,Mobile Pay,Wholesale,4.0,2.0
+12/31/2022,Laptop,Electronics,21,2000000 MMK,10.0,16800.0,Yangon,In-Store,Mobile Pay,Wholesale,2.0,2.0
+1/1/2023,Laptop,Electronics,19,2000000 MMK,15.0,15200.0,Naypyidaw,Agent,Mobile Pay,Wholesale,4.0,1.0
+1/2/2023,Monitor,Electronics,19,625000 MMK,10.0,4750.0,Sagaing,Agent,Credit Card,Wholesale,2.0,7.0
+1/3/2023,Office Chair,Furniture,4,375000 MMK,5.0,600.0,Yangon,In-Store,Mobile Pay,VIP,2.0,3.0
+1/4/2023,Desk,Furniture,23,750000 MMK,5.0,6900.0,Mandalay,Online,Credit Card,Wholesale,3.0,
+1/5/2023,Desk,Furniture,13,750000 MMK,15.0,3900.0,Sagaing,In-Store,Cash,Wholesale,4.0,
+1/6/2023,Keyboard,Accessories,18,100000 MMK,15.0,720.0,Naypyidaw,In-Store,Credit Card,VIP,5.0,5.0
+1/7/2023,Mouse,Accessories,5,62500 MMK,10.0,125.0,Naypyidaw,Online,Credit Card,Retail,,-1.0
+1/8/2023,Desk,Furniture,5,750000 MMK,,1500.0,Yangon,Online,Mobile Pay,VIP,4.0,-1.0
+1/9/2023,Laptop,Electronics,-2,2000000 MMK,10.0,,Sagaing,In-Store,Mobile Pay,Wholesale,2.0,1.0
+1/10/2023,Desk,Furniture,21,750000 MMK,5.0,6300.0,Mandalay,Online,Mobile Pay,Retail,2.0,3.0
+1/11/2023,Mouse,Accessories,5,62500 MMK,,125.0,Yangon,Online,Credit Card,Retail,3.0,
+1/12/2023,Laptop,Electronics,-2,2000000 MMK,0.0,,Bago,In-Store,Mobile Pay,Wholesale,,-1.0
+1/13/2023,Headphones,Accessories,19,125000 MMK,0.0,950.0,Naypyidaw,In-Store,Credit Card,VIP,3.0,5.0
+1/14/2023,Mobile Phone,Electronics,-2,1250000 MMK,5.0,,Mandalay,In-Store,Cash,Wholesale,1.0,
+1/15/2023,Keyboard,Accessories,21,100000 MMK,10.0,840.0,Naypyidaw,In-Store,Cash,Wholesale,3.0,5.0
+1/16/2023,Mouse,Accessories,13,62500 MMK,15.0,325.0,Mandalay,Online,Credit Card,VIP,4.0,1.0
+1/17/2023,Headphones,Accessories,20,125000 MMK,0.0,1000.0,Yangon,In-Store,Cash,Wholesale,,-1.0
+1/18/2023,Desk,Furniture,16,750000 MMK,10.0,4800.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,5.0,7.0
+1/19/2023,Headphones,Accessories,8,125000 MMK,10.0,400.0,Naypyidaw,Agent,Credit Card,Retail,3.0,5.0
+1/20/2023,Monitor,Electronics,15,625000 MMK,15.0,3750.0,Mandalay,In-Store,Credit Card,Wholesale,,
+1/21/2023,Mouse,Accessories,4,62500 MMK,10.0,100.0,Sagaing,Online,Cash,Wholesale,2.0,
+1/22/2023,Mobile Phone,Electronics,17,1250000 MMK,15.0,8500.0,Mandalay,Online,Credit Card,Wholesale,3.0,-1.0
+1/23/2023,Monitor,Electronics,2,625000 MMK,10.0,500.0,Mandalay,Agent,Credit Card,Wholesale,5.0,7.0
+1/24/2023,Headphones,Accessories,5,125000 MMK,0.0,250.0,Naypyidaw,In-Store,Credit Card,VIP,4.0,1.0
+1/25/2023,Office Chair,Furniture,12,375000 MMK,,1800.0,Bago,In-Store,Credit Card,VIP,2.0,5.0
+1/26/2023,Desk,Furniture,21,750000 MMK,10.0,6300.0,Mandalay,In-Store,Mobile Pay,Wholesale,1.0,
+1/27/2023,Office Chair,Furniture,14,375000 MMK,10.0,2100.0,Sagaing,In-Store,Credit Card,Wholesale,2.0,7.0
+1/28/2023,Office Chair,Furniture,18,375000 MMK,,2700.0,Sagaing,Agent,Cash,Retail,5.0,
+1/29/2023,Monitor,Electronics,20,625000 MMK,10.0,5000.0,Yangon,Agent,Cash,Retail,4.0,7.0
+1/30/2023,Mobile Phone,Electronics,13,1250000 MMK,10.0,6500.0,Bago,In-Store,Credit Card,Wholesale,2.0,5.0
+1/31/2023,Office Chair,Furniture,16,375000 MMK,,2400.0,Yangon,Online,Credit Card,Wholesale,4.0,7.0
+2/1/2023,Desk,Furniture,14,750000 MMK,,4200.0,Yangon,Agent,Credit Card,Wholesale,,2.0
+2/2/2023,Keyboard,Accessories,15,100000 MMK,15.0,600.0,Naypyidaw,Agent,Credit Card,VIP,2.0,2.0
+2/3/2023,Office Chair,Furniture,13,375000 MMK,15.0,1950.0,Mandalay,In-Store,Cash,Wholesale,4.0,2.0
+2/4/2023,Monitor,Electronics,6,625000 MMK,15.0,1500.0,Bago,Agent,Mobile Pay,Wholesale,2.0,3.0
+2/5/2023,Office Chair,Furniture,9,375000 MMK,15.0,1350.0,Naypyidaw,Agent,Mobile Pay,Wholesale,2.0,3.0
+2/6/2023,Headphones,Accessories,6,125000 MMK,,300.0,Mandalay,In-Store,Cash,Wholesale,,2.0
+2/7/2023,Monitor,Electronics,20,625000 MMK,10.0,5000.0,Mandalay,In-Store,Credit Card,Wholesale,4.0,1.0
+2/8/2023,Mouse,Accessories,11,62500 MMK,5.0,275.0,Bago,In-Store,Mobile Pay,VIP,3.0,7.0
+2/9/2023,Laptop,Electronics,9,2000000 MMK,10.0,7200.0,Mandalay,In-Store,Credit Card,VIP,5.0,2.0
+2/10/2023,Laptop,Electronics,3,2000000 MMK,,2400.0,Bago,In-Store,Credit Card,Wholesale,5.0,-1.0
+2/11/2023,Laptop,Electronics,10,2000000 MMK,15.0,8000.0,Yangon,In-Store,Credit Card,Wholesale,5.0,3.0
+2/12/2023,Headphones,Accessories,21,125000 MMK,15.0,1050.0,Bago,Online,Credit Card,Retail,4.0,-1.0
+2/13/2023,Mobile Phone,Electronics,2,1250000 MMK,5.0,1000.0,Mandalay,In-Store,Credit Card,Wholesale,4.0,-1.0
+2/14/2023,Monitor,Electronics,20,625000 MMK,0.0,5000.0,Naypyidaw,In-Store,Cash,VIP,5.0,-1.0
+2/15/2023,Headphones,Accessories,8,125000 MMK,10.0,400.0,Sagaing,In-Store,Credit Card,Wholesale,3.0,
+2/16/2023,Headphones,Accessories,20,125000 MMK,0.0,1000.0,Sagaing,In-Store,Cash,Wholesale,,1.0
+2/17/2023,Keyboard,Accessories,7,100000 MMK,10.0,280.0,Bago,In-Store,Credit Card,Retail,,2.0
+2/18/2023,Monitor,Electronics,8,625000 MMK,,2000.0,Naypyidaw,Agent,Credit Card,Retail,5.0,2.0
+2/19/2023,Laptop,Electronics,1,2000000 MMK,10.0,800.0,Naypyidaw,In-Store,Cash,VIP,,2.0
+2/20/2023,Laptop,Electronics,1,2000000 MMK,0.0,800.0,Sagaing,In-Store,Credit Card,Retail,4.0,
+2/21/2023,Mouse,Accessories,5,62500 MMK,0.0,125.0,Sagaing,Online,Cash,Retail,,7.0
+2/22/2023,Laptop,Electronics,18,2000000 MMK,5.0,14400.0,Naypyidaw,Agent,Credit Card,Retail,2.0,5.0
+2/23/2023,Monitor,Electronics,12,625000 MMK,5.0,3000.0,Bago,In-Store,Credit Card,Retail,5.0,5.0
+2/24/2023,Monitor,Electronics,20,625000 MMK,10.0,5000.0,Yangon,Online,Credit Card,VIP,,2.0
+2/25/2023,Keyboard,Accessories,20,100000 MMK,5.0,800.0,Mandalay,In-Store,Cash,Retail,4.0,2.0
+2/26/2023,Desk,Furniture,18,750000 MMK,15.0,5400.0,Yangon,Agent,Mobile Pay,Wholesale,4.0,5.0
+2/27/2023,Laptop,Electronics,20,2000000 MMK,,16000.0,Sagaing,In-Store,Credit Card,Wholesale,1.0,-1.0
+2/28/2023,Keyboard,Accessories,19,100000 MMK,10.0,760.0,Mandalay,Online,Cash,Retail,2.0,-1.0
+3/1/2023,Mobile Phone,Electronics,21,1250000 MMK,15.0,10500.0,Naypyidaw,In-Store,Cash,Wholesale,1.0,7.0
+3/2/2023,Mouse,Accessories,8,62500 MMK,5.0,200.0,Naypyidaw,In-Store,Credit Card,Wholesale,3.0,-1.0
+3/3/2023,Office Chair,Furniture,22,375000 MMK,0.0,3300.0,Yangon,Agent,Credit Card,Retail,4.0,1.0
+3/4/2023,Mobile Phone,Electronics,8,1250000 MMK,5.0,4000.0,Sagaing,In-Store,Credit Card,VIP,1.0,-1.0
+3/5/2023,Mouse,Accessories,14,62500 MMK,5.0,350.0,Sagaing,In-Store,Cash,Retail,1.0,5.0
+3/6/2023,Keyboard,Accessories,-2,100000 MMK,15.0,,Sagaing,Agent,Cash,VIP,5.0,3.0
+3/7/2023,Keyboard,Accessories,3,100000 MMK,15.0,120.0,Sagaing,In-Store,Mobile Pay,Wholesale,1.0,3.0
+3/8/2023,Laptop,Electronics,4,2000000 MMK,0.0,3200.0,Naypyidaw,In-Store,Cash,Retail,,
+3/9/2023,Mobile Phone,Electronics,0,1250000 MMK,15.0,,Mandalay,Agent,Cash,Wholesale,5.0,1.0
+3/10/2023,Headphones,Accessories,-2,125000 MMK,,,Yangon,Agent,Mobile Pay,VIP,4.0,7.0
+3/11/2023,Mouse,Accessories,14,62500 MMK,0.0,350.0,Bago,Agent,Cash,Retail,3.0,
+3/12/2023,Headphones,Accessories,17,125000 MMK,,850.0,Bago,Online,Cash,VIP,3.0,5.0
+3/13/2023,Monitor,Electronics,11,625000 MMK,15.0,2750.0,Bago,In-Store,Credit Card,Wholesale,1.0,7.0
+3/14/2023,Mouse,Accessories,6,62500 MMK,,150.0,Naypyidaw,Agent,Credit Card,VIP,,2.0
+3/15/2023,Mobile Phone,Electronics,21,1250000 MMK,,10500.0,Bago,Agent,Credit Card,Wholesale,5.0,3.0
+3/16/2023,Laptop,Electronics,21,2000000 MMK,10.0,16800.0,Sagaing,In-Store,Credit Card,VIP,1.0,2.0
+3/17/2023,Monitor,Electronics,8,625000 MMK,,2000.0,Bago,In-Store,Cash,Retail,,3.0
+3/18/2023,Office Chair,Furniture,14,375000 MMK,,2100.0,Yangon,Agent,Mobile Pay,VIP,3.0,
+3/19/2023,Mouse,Accessories,21,62500 MMK,10.0,525.0,Mandalay,In-Store,Mobile Pay,Retail,,1.0
+3/20/2023,Desk,Furniture,8,750000 MMK,10.0,2400.0,Naypyidaw,In-Store,Credit Card,Retail,1.0,
+3/21/2023,Headphones,Accessories,17,125000 MMK,5.0,850.0,Naypyidaw,Agent,Cash,Wholesale,,
+3/22/2023,Mouse,Accessories,16,62500 MMK,0.0,400.0,Bago,Agent,Mobile Pay,VIP,5.0,3.0
+3/23/2023,Desk,Furniture,18,750000 MMK,5.0,5400.0,Naypyidaw,Online,Mobile Pay,Retail,4.0,5.0
+3/24/2023,Mouse,Accessories,1,62500 MMK,10.0,25.0,Bago,In-Store,Credit Card,Retail,1.0,7.0
+3/25/2023,Office Chair,Furniture,21,375000 MMK,0.0,3150.0,Naypyidaw,In-Store,Credit Card,VIP,5.0,2.0
+3/26/2023,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Bago,Online,Credit Card,Retail,2.0,3.0
+3/27/2023,Desk,Furniture,13,750000 MMK,0.0,3900.0,Bago,In-Store,Cash,VIP,2.0,-1.0
+3/28/2023,Laptop,Electronics,0,2000000 MMK,0.0,,Sagaing,Online,Credit Card,Wholesale,5.0,3.0
+3/29/2023,Mouse,Accessories,0,62500 MMK,0.0,,Mandalay,In-Store,Credit Card,VIP,,3.0
+3/30/2023,Laptop,Electronics,19,2000000 MMK,5.0,15200.0,Yangon,In-Store,Cash,Retail,3.0,2.0
+3/31/2023,Headphones,Accessories,13,125000 MMK,15.0,650.0,Bago,Agent,Mobile Pay,Retail,1.0,1.0
+4/1/2023,Office Chair,Furniture,5,375000 MMK,,750.0,Yangon,Agent,Credit Card,Wholesale,3.0,5.0
+4/2/2023,Desk,Furniture,3,750000 MMK,15.0,900.0,Bago,In-Store,Cash,VIP,4.0,5.0
+4/3/2023,Office Chair,Furniture,16,375000 MMK,,2400.0,Sagaing,Agent,Mobile Pay,Retail,,2.0
+4/4/2023,Keyboard,Accessories,8,100000 MMK,,320.0,Naypyidaw,Online,Cash,Retail,3.0,2.0
+4/5/2023,Desk,Furniture,8,750000 MMK,15.0,2400.0,Yangon,In-Store,Credit Card,VIP,3.0,7.0
+4/6/2023,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Mandalay,Agent,Mobile Pay,VIP,5.0,2.0
+4/7/2023,Desk,Furniture,5,750000 MMK,,1500.0,Sagaing,In-Store,Credit Card,VIP,2.0,1.0
+4/8/2023,Mobile Phone,Electronics,7,1250000 MMK,15.0,3500.0,Yangon,In-Store,Credit Card,VIP,2.0,7.0
+4/9/2023,Office Chair,Furniture,19,375000 MMK,15.0,2850.0,Sagaing,In-Store,Mobile Pay,Wholesale,1.0,7.0
+4/10/2023,Keyboard,Accessories,10,100000 MMK,15.0,400.0,Bago,Agent,Cash,Retail,1.0,
+4/11/2023,Mobile Phone,Electronics,9,1250000 MMK,0.0,4500.0,Bago,Online,Cash,Retail,2.0,2.0
+4/12/2023,Keyboard,Accessories,2,100000 MMK,,80.0,Naypyidaw,Online,Credit Card,VIP,,2.0
+4/13/2023,Keyboard,Accessories,23,100000 MMK,5.0,920.0,Bago,In-Store,Credit Card,VIP,4.0,-1.0
+4/14/2023,Office Chair,Furniture,-2,375000 MMK,10.0,,Sagaing,In-Store,Mobile Pay,Retail,1.0,7.0
+4/15/2023,Keyboard,Accessories,6,100000 MMK,15.0,240.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,,
+4/16/2023,Office Chair,Furniture,22,375000 MMK,5.0,3300.0,Mandalay,Agent,Cash,VIP,3.0,2.0
+4/17/2023,Mobile Phone,Electronics,5,1250000 MMK,5.0,2500.0,Sagaing,In-Store,Credit Card,Wholesale,4.0,5.0
+4/18/2023,Office Chair,Furniture,20,375000 MMK,,3000.0,Naypyidaw,Agent,Credit Card,Wholesale,5.0,7.0
+4/19/2023,Keyboard,Accessories,1,100000 MMK,,40.0,Naypyidaw,In-Store,Mobile Pay,VIP,1.0,3.0
+4/20/2023,Monitor,Electronics,17,625000 MMK,10.0,4250.0,Bago,In-Store,Mobile Pay,VIP,,5.0
+4/21/2023,Monitor,Electronics,7,625000 MMK,,1750.0,Sagaing,Online,Credit Card,VIP,1.0,5.0
+4/22/2023,Laptop,Electronics,17,2000000 MMK,5.0,13600.0,Mandalay,In-Store,Credit Card,VIP,4.0,7.0
+4/23/2023,Headphones,Accessories,0,125000 MMK,15.0,,Naypyidaw,Agent,Credit Card,Retail,1.0,7.0
+4/24/2023,Desk,Furniture,0,750000 MMK,0.0,,Mandalay,In-Store,Mobile Pay,Retail,3.0,
+4/25/2023,Mobile Phone,Electronics,16,1250000 MMK,,8000.0,Yangon,Agent,Mobile Pay,VIP,2.0,7.0
+4/26/2023,Keyboard,Accessories,22,100000 MMK,15.0,880.0,Sagaing,In-Store,Credit Card,Wholesale,4.0,3.0
+4/27/2023,Office Chair,Furniture,13,375000 MMK,15.0,1950.0,Mandalay,In-Store,Credit Card,VIP,,
+4/28/2023,Headphones,Accessories,8,125000 MMK,10.0,400.0,Yangon,In-Store,Mobile Pay,Wholesale,2.0,3.0
+4/29/2023,Headphones,Accessories,24,125000 MMK,0.0,1200.0,Yangon,In-Store,Cash,VIP,4.0,-1.0
+4/30/2023,Monitor,Electronics,14,625000 MMK,,3500.0,Yangon,Online,Mobile Pay,VIP,4.0,
+5/1/2023,Desk,Furniture,1,750000 MMK,10.0,300.0,Naypyidaw,Online,Cash,Retail,,2.0
+5/2/2023,Laptop,Electronics,24,2000000 MMK,15.0,19200.0,Mandalay,In-Store,Credit Card,Retail,,3.0
+5/3/2023,Mouse,Accessories,12,62500 MMK,15.0,300.0,Mandalay,In-Store,Mobile Pay,VIP,2.0,3.0
+5/4/2023,Laptop,Electronics,9,2000000 MMK,5.0,7200.0,Mandalay,In-Store,Credit Card,Retail,5.0,-1.0
+5/5/2023,Keyboard,Accessories,17,100000 MMK,5.0,680.0,Yangon,In-Store,Credit Card,Wholesale,4.0,3.0
+5/6/2023,Mobile Phone,Electronics,20,1250000 MMK,0.0,10000.0,Sagaing,In-Store,Mobile Pay,VIP,,
+5/7/2023,Monitor,Electronics,17,625000 MMK,15.0,4250.0,Naypyidaw,Online,Mobile Pay,Retail,5.0,
+5/8/2023,Mouse,Accessories,13,62500 MMK,10.0,325.0,Bago,In-Store,Credit Card,VIP,,2.0
+5/9/2023,Keyboard,Accessories,0,100000 MMK,15.0,,Bago,In-Store,Mobile Pay,Wholesale,3.0,5.0
+5/10/2023,Mobile Phone,Electronics,0,1250000 MMK,10.0,,Mandalay,In-Store,Mobile Pay,VIP,5.0,
+5/11/2023,Laptop,Electronics,18,2000000 MMK,5.0,14400.0,Yangon,Online,Cash,Wholesale,1.0,5.0
+5/12/2023,Keyboard,Accessories,21,100000 MMK,0.0,840.0,Yangon,In-Store,Credit Card,Retail,3.0,
+5/13/2023,Headphones,Accessories,4,125000 MMK,10.0,200.0,Sagaing,Agent,Credit Card,Retail,3.0,
+5/14/2023,Office Chair,Furniture,22,375000 MMK,10.0,3300.0,Sagaing,In-Store,Cash,VIP,2.0,5.0
+5/15/2023,Headphones,Accessories,15,125000 MMK,0.0,750.0,Sagaing,Agent,Credit Card,VIP,1.0,
+5/16/2023,Headphones,Accessories,0,125000 MMK,10.0,,Sagaing,Agent,Credit Card,Retail,,3.0
+5/17/2023,Headphones,Accessories,2,125000 MMK,,100.0,Naypyidaw,Online,Credit Card,VIP,3.0,2.0
+5/18/2023,Desk,Furniture,5,750000 MMK,5.0,1500.0,Bago,Agent,Credit Card,VIP,2.0,1.0
+5/19/2023,Mouse,Accessories,19,62500 MMK,0.0,475.0,Sagaing,Online,Credit Card,VIP,2.0,1.0
+5/20/2023,Headphones,Accessories,18,125000 MMK,0.0,900.0,Mandalay,Agent,Cash,VIP,5.0,7.0
+5/21/2023,Monitor,Electronics,19,625000 MMK,10.0,4750.0,Sagaing,In-Store,Cash,VIP,1.0,2.0
+5/22/2023,Mouse,Accessories,5,62500 MMK,,125.0,Naypyidaw,In-Store,Credit Card,Wholesale,1.0,1.0
+5/23/2023,Desk,Furniture,21,750000 MMK,0.0,6300.0,Sagaing,Agent,Mobile Pay,VIP,3.0,3.0
+5/24/2023,Laptop,Electronics,18,2000000 MMK,15.0,14400.0,Bago,In-Store,Cash,VIP,1.0,7.0
+5/25/2023,Headphones,Accessories,-2,125000 MMK,,,Bago,In-Store,Credit Card,VIP,5.0,7.0
+5/26/2023,Keyboard,Accessories,24,100000 MMK,10.0,960.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,4.0,2.0
+5/27/2023,Keyboard,Accessories,19,100000 MMK,0.0,760.0,Naypyidaw,Agent,Cash,VIP,2.0,2.0
+5/28/2023,Office Chair,Furniture,2,375000 MMK,15.0,300.0,Sagaing,In-Store,Credit Card,Retail,,2.0
+5/29/2023,Mouse,Accessories,6,62500 MMK,10.0,150.0,Yangon,Online,Credit Card,VIP,2.0,2.0
+5/30/2023,Desk,Furniture,12,750000 MMK,15.0,3600.0,Naypyidaw,Online,Credit Card,Retail,,5.0
+5/31/2023,Desk,Furniture,6,750000 MMK,15.0,1800.0,Mandalay,In-Store,Credit Card,VIP,,-1.0
+6/1/2023,Office Chair,Furniture,8,375000 MMK,15.0,1200.0,Sagaing,In-Store,Credit Card,VIP,,2.0
+6/2/2023,Keyboard,Accessories,0,100000 MMK,15.0,,Sagaing,In-Store,Credit Card,Wholesale,4.0,5.0
+6/3/2023,Keyboard,Accessories,20,100000 MMK,5.0,800.0,Yangon,In-Store,Credit Card,VIP,1.0,3.0
+6/4/2023,Mobile Phone,Electronics,23,1250000 MMK,0.0,11500.0,Yangon,In-Store,Mobile Pay,VIP,4.0,
+6/5/2023,Keyboard,Accessories,6,100000 MMK,0.0,240.0,Sagaing,Agent,Cash,Wholesale,3.0,2.0
+6/6/2023,Headphones,Accessories,19,125000 MMK,0.0,950.0,Bago,In-Store,Mobile Pay,VIP,,3.0
+6/7/2023,Headphones,Accessories,18,125000 MMK,5.0,900.0,Bago,Online,Credit Card,Wholesale,5.0,-1.0
+6/8/2023,Desk,Furniture,18,750000 MMK,5.0,5400.0,Sagaing,Online,Credit Card,Wholesale,5.0,3.0
+6/9/2023,Keyboard,Accessories,5,100000 MMK,10.0,200.0,Naypyidaw,Agent,Mobile Pay,Wholesale,5.0,2.0
+6/10/2023,Monitor,Electronics,18,625000 MMK,5.0,4500.0,Yangon,In-Store,Credit Card,VIP,3.0,
+6/11/2023,Headphones,Accessories,11,125000 MMK,15.0,550.0,Yangon,In-Store,Mobile Pay,VIP,3.0,-1.0
+6/12/2023,Office Chair,Furniture,10,375000 MMK,15.0,1500.0,Naypyidaw,In-Store,Credit Card,VIP,5.0,2.0
+"Tuesday, June 13, 2023",Keyboard,Accessories,4,100000 MMK,10.0,160.0,Mandalay,Agent,Mobile Pay,Retail,3.0,7.0
+6/14/2023,Headphones,Accessories,18,125000 MMK,0.0,900.0,Mandalay,Agent,Mobile Pay,VIP,3.0,1.0
+6/15/2023,Monitor,Electronics,7,625000 MMK,10.0,1750.0,Bago,Agent,Mobile Pay,Wholesale,4.0,
+6/16/2023,Keyboard,Accessories,-2,100000 MMK,0.0,,Mandalay,Online,Credit Card,VIP,2.0,3.0
+6/17/2023,Desk,Furniture,13,750000 MMK,,3900.0,Yangon,Agent,Cash,VIP,2.0,2.0
+6/18/2023,Desk,Furniture,11,750000 MMK,0.0,3300.0,Sagaing,Agent,Credit Card,VIP,4.0,1.0
+6/19/2023,Office Chair,Furniture,4,375000 MMK,15.0,600.0,Mandalay,Agent,Cash,VIP,1.0,2.0
+6/20/2023,Keyboard,Accessories,23,100000 MMK,0.0,920.0,Naypyidaw,Online,Mobile Pay,Retail,4.0,7.0
+6/21/2023,Laptop,Electronics,9,2000000 MMK,,7200.0,Bago,Agent,Credit Card,VIP,,7.0
+6/22/2023,Laptop,Electronics,13,2000000 MMK,10.0,10400.0,Bago,Online,Mobile Pay,Wholesale,4.0,3.0
+6/23/2023,Mobile Phone,Electronics,23,1250000 MMK,10.0,11500.0,Bago,In-Store,Cash,VIP,1.0,-1.0
+6/24/2023,Monitor,Electronics,0,625000 MMK,10.0,,Mandalay,In-Store,Cash,Retail,1.0,
+6/25/2023,Desk,Furniture,14,750000 MMK,0.0,4200.0,Naypyidaw,Agent,Credit Card,Wholesale,2.0,7.0
+6/26/2023,Headphones,Accessories,6,125000 MMK,5.0,300.0,Mandalay,In-Store,Credit Card,Retail,,2.0
+6/27/2023,Office Chair,Furniture,24,375000 MMK,0.0,3600.0,Yangon,In-Store,Credit Card,Wholesale,3.0,1.0
+6/28/2023,Office Chair,Furniture,8,375000 MMK,,1200.0,Sagaing,Online,Cash,Wholesale,5.0,3.0
+6/29/2023,Mobile Phone,Electronics,16,1250000 MMK,,8000.0,Sagaing,Online,Cash,Retail,2.0,
+6/30/2023,Desk,Furniture,6,750000 MMK,5.0,1800.0,Bago,Online,Credit Card,VIP,,3.0
+7/1/2023,Mobile Phone,Electronics,7,1250000 MMK,10.0,3500.0,Bago,Online,Cash,VIP,4.0,1.0
+7/2/2023,Desk,Furniture,8,750000 MMK,10.0,2400.0,Bago,Agent,Mobile Pay,VIP,3.0,1.0
+7/3/2023,Keyboard,Accessories,3,100000 MMK,,120.0,Naypyidaw,In-Store,Mobile Pay,Wholesale,,1.0
+7/4/2023,Office Chair,Furniture,13,375000 MMK,15.0,1950.0,Naypyidaw,Online,Credit Card,Wholesale,2.0,7.0
+7/5/2023,Laptop,Electronics,8,2000000 MMK,10.0,6400.0,Mandalay,Agent,Credit Card,Wholesale,2.0,
+7/6/2023,Headphones,Accessories,6,125000 MMK,15.0,300.0,Bago,Online,Credit Card,Retail,3.0,-1.0
+7/7/2023,Headphones,Accessories,9,125000 MMK,10.0,450.0,Bago,In-Store,Credit Card,VIP,,-1.0
+7/8/2023,Mobile Phone,Electronics,7,1250000 MMK,0.0,3500.0,Yangon,Online,Cash,Wholesale,3.0,3.0
+7/9/2023,Desk,Furniture,16,750000 MMK,10.0,4800.0,Bago,In-Store,Mobile Pay,Wholesale,1.0,1.0
+7/10/2023,Keyboard,Accessories,13,100000 MMK,15.0,520.0,Bago,In-Store,Cash,VIP,2.0,2.0
+7/11/2023,Desk,Furniture,11,750000 MMK,0.0,3300.0,Naypyidaw,Agent,Credit Card,VIP,,2.0
+7/12/2023,Mobile Phone,Electronics,21,1250000 MMK,5.0,10500.0,Sagaing,Agent,Credit Card,VIP,2.0,5.0
+7/13/2023,Laptop,Electronics,24,2000000 MMK,,19200.0,Yangon,In-Store,Credit Card,Retail,3.0,3.0
+7/14/2023,Laptop,Electronics,18,2000000 MMK,0.0,14400.0,Naypyidaw,In-Store,Mobile Pay,VIP,2.0,
+7/15/2023,Keyboard,Accessories,1,100000 MMK,0.0,40.0,Mandalay,Agent,Mobile Pay,Retail,,2.0
+7/16/2023,Headphones,Accessories,7,125000 MMK,,350.0,Yangon,In-Store,Cash,VIP,,7.0
+7/17/2023,Laptop,Electronics,22,2000000 MMK,,17600.0,Sagaing,In-Store,Cash,VIP,2.0,3.0
+7/18/2023,Desk,Furniture,17,750000 MMK,5.0,5100.0,Bago,Online,Credit Card,VIP,3.0,3.0
+7/19/2023,Headphones,Accessories,17,125000 MMK,10.0,850.0,Naypyidaw,In-Store,Cash,Wholesale,3.0,7.0
+"Thursday, July 20, 2023",Office Chair,Furniture,15,375000 MMK,10.0,2250.0,Yangon,Agent,Credit Card,Wholesale,5.0,1.0
+7/21/2023,Keyboard,Accessories,13,100000 MMK,15.0,520.0,Mandalay,In-Store,Cash,Wholesale,4.0,1.0
+7/22/2023,Headphones,Accessories,7,125000 MMK,0.0,350.0,Mandalay,In-Store,Credit Card,Wholesale,2.0,1.0
+7/23/2023,Mouse,Accessories,19,62500 MMK,,475.0,Mandalay,Online,Credit Card,VIP,5.0,3.0
